@@ -117,7 +117,7 @@
 </div>
 <main itemscope itemtype="https://schema.org/LearningResource https://schema.org/MathSolver" id="cgs">
 <meta itemprop="name" content="Core Geometric System ™">
-<meta itemprop="dateModified" content="2026-11-30T16:19:29+02:00">
+<meta itemprop="dateModified" content="2026-11-30T19:00:29+02:00">
 <meta itemprop="accessMode" content="mathOnVisual">
 <meta itemprop="accessMode" content="textual">
 <meta itemprop="accessMode" content="visual">
@@ -7517,8 +7517,221 @@ Thus, the V = base × height / 3 formula, and its so-called "calculus-based proo
 <nav style="margin:12px" itemprop="about" itemscope itemtype="https://schema.org/BreadcrumbList" id="breadcrumbs">
 <h2 itemprop="name">Key Points:</h2>
   <br><br>
-	<div itemprop="itemListElement" itemscope itemtype="https://schema.org/ListItem">
+<div itemprop="itemListElement" itemscope itemtype="https://schema.org/ListItem">
     <meta itemprop="position" content="1">
+    <a class="rounded-button" href="#circle" itemprop="item">
+      <h3 itemprop="name">Area of a Circle = 3.2 × radius²</h3>
+	  <br>
+    <span itemprop="description"><strong>The area of a circle is defined by comparing it to a square since that is the base of area calculation.</strong>
+		<br><br>
+		The circle can be cut into four quadrants, each placed with their origin on the vertices of a square.
+		<br><br>
+		In this layout the arcs of the quadrants of an inscribed circle would meet at the midpoints of the sides of the square, leaving some of the square uncovered.
+		<br>
+		The arcs of the quadrants of a circumscribed circle would overlap, and intersect at the center of the square, covering it all.
+		<br>
+		<strong>The arcs of the quadrants of the circle that equals in area to the square intersect right in between those limits, at the quarters on its centerlines.</strong>
+		<br><br>
+		The length of the centerline equals the side length of the square.
+		<br>
+		The quarter of the centerline and the half of the side of the square form two legs of a right triangle with its hypotenuse equal to the radius.
+		<br>
+		The ratio between the radius and the side length is calculable.
+		<br><br>
+		radius²=(side/2)²+side²
+		<br><br>
+		radius=side√5/4</span>
+	<br><br><br>
+	<span itemprop="disambiguatingDescription"><strong>The widely used A = pi × r² formula is not a result of direct geometric comparison, nor a direct result of calculus. It’s multiplying the approximate circumference formula C = 2pi × r by half the radius</strong>, treating the area as the sum of infinitesimal rings. While that method is algebraically valid, it relies on the approximate circumference and bypasses the geometric logic that defines area: the comparison to a square.</span>
+	</a>
+  </div>
+<br><br><br>
+<div itemprop="itemListElement" itemscope itemtype="https://schema.org/ListItem">
+    <meta itemprop="position" content="2">
+    <a class="rounded-button" href="#circle_area_proof" itemprop="item">
+      <h3 itemprop="name">Constructive algebraic proof of that 3.2radius² is the exact area of a circle</h3>
+    <br>
+	  <span itemprop="description"><strong>In the quadrant circles to square layout, the arc‑intersection condition fixes the side to radius ratio as 4 / √5. With that ratio established, the overlapping area equals to the uncovered area in the middle, hence the sum of the areas of the quadrants is equal to the area of the square. That square represents the area of the circle in square units.
+		The area balance is determined through the areas that arise in this configuration: 
+		  <br>
+		  1. the curvilinear region uncovered by the quadrants at the middle of the square, and 
+		  <br>
+		  2. the circular segment halves overlapping along the centerline.
+		<br><br>
+		Quarter of the middle of the square, uncovered by the quadrant circles: 
+		<br>
+		3.2r²/4-(3.2r²((90°-2Atan(1/2))/360°)+2((√(3.2)/4)(√(3.2)/2)/2))
+        <br><br>
+		Quarter of the total overlapping area:
+		<br>
+		2(3.2r²×((90°-Atan(1/2))/360°)-((√(3.2)/4)(√(3.2)/2)/2))
+        <br><br>
+		Dividing both sides by 3.2r².
+		  <br>
+		Substituting 90° / 360° for 1 / 4.
+		  <br>
+		Uncovered area = overlapping area. 
+		  <br>
+		  Since the four quadrants are the original pieces of the circle, the circle area is exactly 3.2r².
+		  <br><br>
+		Verifying that this is an identity; not tautology:
+		  <br>
+		Instead of the quadrant circles, four smaller squares are used, each having exactly one quarter of the area of the equiareal square. Each smaller square spans between the origin and the points where the circle’s arc intersects the sides of the equiareal square. Because of this placement, the overlapping regions of the smaller squares add up to precisely one quarter of the equiareal square.
+		  <br>
+		The areas are perfectly balanced if 
+		  <br>
+		  -1.: the parts of the circle uncovered by the smaller squares (the four curvilinear regions at the vertices and the four circular segments lying outside the equiareal square) equal the area where the smaller squares overlap, and 
+		  <br>
+		  -2.: the circular segments lying outside the equiareal square equal the straight‑edged vertex regions lying outside the circle.
+		  <br><br>
+		Calculating a half of the area of an outlying segment by subtracting a triangle from a circle slice: 
+		  <br>
+		  3.2r²×Atan(1/2)/360°-r²/5
+		  <br><br>
+		Calculating a half of an uncovered curvilinear area by subtracting a triangle from a circle slice: 
+		  <br>
+		  3.2r²×(45°-Atan(1/2))/360°-r²/10
+		  <br><br>
+		Adding an outlying segment and an uncovered curvilinear area yields r²/5.
+		  <br>
+		The sum of the outlying segments and the uncovered curvilinear areas equals exactly the overlapping areas of the small squares.
+		Since the sum of an outlying segment and an uncovered curvilinear area is exactly r²/5, subtracting an uncovered curvilinear area from a square with an area of r²/5 shows that the area of a straight‑edged vertex region lying outside the circle equals exactly the area of an outlying segment.
+		  <br>
+		The arc intersects the sides of a concentric square at its quarters only if side/radius=4/√5, hence this is the only true area balance ratio.</strong></span>
+	</a>
+  </div>
+<br><br><br>
+  <div itemprop="itemListElement" itemscope itemtype="https://schema.org/ListItem">
+    <meta itemprop="position" content="3">
+    <a class="rounded-button" href="#pi" itemprop="item">
+      <h3 itemprop="name">Refute of the mathematical constant pi≈3.14...</h3>
+    <br>
+	  <span itemprop="description"><strong>The mathematical constant pi≈3.14... was approximated by assuming that the circumference rests in between the theoretical maximum perimeter of the inscribed polygon and the minimum of the circumscribed polygon.</strong></span>
+	<br><br>
+	  <span itemprop="disambiguatingDescription"><strong>But whether a polygon can be circumscribed about a circle depends on whether its perimeter is sufficiently greater than the circumference. 
+When the perimeter of a regular polygon equals — or is close enough to — the circumference, the sides are too short to remain tangent to the circle; they cut through the arc. 
+This behavior is easy to see in polygons with a low side count. 
+The bisection procedure guarantees that each new perimeter created by repeatedly bisecting a circumscribed hexagon is smaller than the previous one. 
+To know if the polygons are still circumscribed at every finite step, you must already know if the perimeter is large enough that no crossing occurs. 
+Yet finding the circumference is the very purpose of the method. 
+Archimedes discarded that, relying entirely on the traditional concept of "circumscribed", claiming that every polygon side lies on a line tangent to the circle — where a tangent is defined as touching at exactly one single point. 
+But that is just an abstract concept; not an accurate observation, nor a true axiom. 
+It is never demonstrated; it is simply taken for granted. 
+The premise of each side touching at only one point was meant to guarantee that the vertices lay strictly outside of the circle, hence the triangle formed by the tangent point, vertex, and midpoint should structurally contain the entire circle slice, forcing the straight side to be strictly longer than the arc, ensuring that every polygon obtained by repeatedly bisecting a circumscribed hexagon remains circumscribed in the finite side count interval, and it collapses into the circle at infinity. 
+According to traditional geometry, "a point is dimensionless, meaning it has no width, nor height — or width = 0, height = 0" and "a line is a set of points, therefore, it has no thickness". Note that under these premises, even if an abstract point is assigned a dimension of zero, any realized or constructed line must possess an operational width of at least one constituent spatial unit. 
+To maintain a full point of separation over a 3‑point long segment, the sagitta‑to‑chord ratio would need to exceed 3 : 4. That is an unrealistically steep curve. 
+This is where the traditional concept of tangency becomes visibly distorted. 
+In reality, as the side count increases in a regular polygon, the central angle subtended by a single side drops significantly — it approaches 0°. 
+For any macro-scale circle, the central angle subtended by three contiguous spatial units is an infinitesimal fraction of a degree. At these microscopic angles, the sagitta collapses quadratically toward zero — falling orders of magnitude below the single-unit threshold required to maintain physical separation between the arc and the tangent line. 
+If the separation distance between the arc and the line drops below the dimension of a single constituent point, the gap between the polygon's side and the circular arc ceases to exist. The points representing the arc and the points representing the line occupy the same spatial locations, meaning single‑point tangency dissolves into a shared, multi‑point tangent section. The arc and the line segment become indistinguishable across a finite interval — they physically and logically coincide. The supposed tangent lines merge, overlap, or cross the arc. The required vertex clearance approaches spatial insignificance.
+Classical limits assume infinite resolution to avoid this collapse. Classical geometry insists on maintaining a physical gap by declaring the tiny separation distance to be the "new minimum unit," but that comes with an inevitable consequence: the original tangent point itself morphs into a segment composed of several of these new minimum units. 
+Either path leads to the same inescapable conclusion: Classical tangency is not physically or logically realizable under its own axioms. It is just a mathematical abstraction. In reality, as the angle shrinks, the curve flattens relative to the line, creating a multi-point span of coincidence / overlap. The boundary is not touching at an isolated 0‑dimensional point; the polygon's side and the arc are forced into a multi‑point coincidence. 
+Why that is pivotal: Archimedean pi bounds rely on taking the side count to infinity — which explicitly forces the central angle of each section approaching 0°. 
+As the side count approaches infinity and the central angles approach 0°, the lack of the idealized single‑point tangency invalidates the comparison that classical pi derivations rely upon. 
+The classical argument that the polygons remain tangent indefinitely fails. 
+It cannot be used to refute the circumference = 3.2diameter. 
+The area–square construction gives the true ratio. 
+Differentiating with respect to the radius gives a circumference exactly 3.2diameter. 
+This is not an approximation; it follows directly from finite geometric construction. 
+This finite construction avoids the infinite-regress trap entirely.</strong>
+		  <br>
+		  A circumscribed n‑gon has a perimeter: 
+		  <br>
+		  P(n) = n × tan(180° / n) × d 
+		  <br>
+		  P(12) = 12 × tan(15°) × d ≈ 3.2154d 
+		  <br>
+		  P(24) = 24 × tan(7.5°) × d ≈ 3.16d 
+		  <br>
+		  Comparing to the true circumference, 3.2d: A hexagon can be circumscribed about a circle. An octagon can still be circumscribed. But as the number of sides increases, each side becomes shorter and shorter, and eventually the straight sides can no longer maintain true tangency. They begin to cut through the circle instead of just touching it. The 12‑gon is a borderline case. Its perimeter is still slightly greater than 3.2d, so it may or may not maintain true tangency. But the 24‑gon — and any polygon with more sides — cannot be circumscribed at all, because a circumscribed polygon must always satisfy P(n) > C. Once P(n) drops below 3.2d, the sides become too short to touch the circle at a single point. They inevitably cut through the arc instead of remaining outside it. 
+		  <br>
+		  Think of a honeycomb cell. The bees build a perfect hexagon, fill it, and later dig a circular hole inside it. If we treat the filled space as a perfect hexagon and the hole as a perfect inscribed circle, we get a very clear picture of what “circumscribed” and “inscribed” really mean in practice. Bees can make a hexagon around a circle. Bees could make an octagon around a circle. But at some point — around 12 sides — the walls would collapse inward because the straight edges cannot maintain tangency. 
+		  <br>
+		  <strong>This shows the critical flaw in the Archimedean method. The classical approach of single‑point tangency — and all assumptions based on it — fail here. The circumscribed‑polygon upper limit is not structurally guaranteed. 
+The assumption “we can always bisect again and obtain another circumscribed polygon” fails constructively at a surprisingly small, finite side count, not only in some unreachable infinite limit. 
+Once the perimeter of the constructed polygon falls below the true circumference, the tangent‑doubling formulas no longer describe a real circumscribed polygon. They describe a figure that has already slipped inside the circle. 
+So the theoretical “infinite‑sided circumscribed polygon” does not collapse into the circle from above. 
+It is simply a polygon whose sides have become so short that they no longer maintain tangency. It behaves more like a polygon pushed inward by isoperimetry than like a circle approached by limits. 
+The floor of Archimedes’ “upper limit” approaches the ceiling of the lower limit by passing through the true circumference unknowingly. 
+Hence, the convergence toward ~3.14d is not a discovery of the pi, not even a well-defined limit, but an artifact of forcing a construction that has already become geometrically impossible.</strong></span>
+	</a>
+  </div>
+<br><br><br>
+  <div itemprop="itemListElement" itemscope itemtype="https://schema.org/ListItem">
+    <meta itemprop="position" content="4">
+    <a class="rounded-button" href="#circumference" itemprop="item">
+      <h3 itemprop="name">Circumference = 6.4 × radius</h3>
+    <br>
+	  <span itemprop="description"><strong>The circumference of a circle is derived algebraically from its area by subtracting a circle with a radius smaller than the radius of the actual circle by the virtual thickness of the circumference — which distinguishes it from the rest of the circle —, and dividing the difference by that thickness.</strong>
+		  <br><br>
+		  Take a circle with radius = r. (A = 3.2r²).
+		  <br><br>
+		  Let x represent the virtual thickness of the circumference.
+		  <br>
+		  Subtract an inner circle with radius = r - x, 
+		  <br>
+		  (A = 3.2(r - x)²) to generate the boundary region entity.
+		  <br><br>
+		  As x approaches 0, the difference between the areas of the ring representing the circumference and a rectangle with sides equal to the length and the thickness of the circumference becomes negligible.
+		  <br><br>
+		  The length of the two shorter sides of the rectangle is x.
+		  <br><br>
+		  The length of the two longer sides is the area of the rectangle divided by x. 
+		  <br>
+		  C=( 3.2 × radius² - 3.2 × ( radius - x )² ) / x
+		  <br><br>
+		  The length of the circumference approaches 6.4 × radius as its thickness approaches 0.
+	  </span>
+	<br><br><br>
+	  <span itemprop="disambiguatingDescription"><strong>The widely used pi≈3.14... is an artifact of a fundamentally flawed theoretical approximate. It was approximated by assuming that the circumference rests in between the theoretical maximum perimeter of the inscribed polygon and the minimum of the circumscribed polygon.</strong></span>
+	</a>
+  </div>
+<br><br><br>
+  <div itemprop="itemListElement" itemscope itemtype="https://schema.org/ListItem">
+    <meta itemprop="position" content="5">
+    <a class="rounded-button" href="#sphere" itemprop="item">
+      <h3 itemprop="name">Volume of a Sphere = ( √(3.2) × radius )³</h3>
+    <br>
+	  <span itemprop="description"><strong>The volume of a sphere is defined by comparing it to a cube, since that is the base of volume calculation. The volume of a sphere equals the cubic value of the square root of its cross-sectional area, just like a cube.</strong></span>
+	<br><br><br>
+	  <span itemprop="disambiguatingDescription"><strong>The widely used V = 4 / 3 × pi × radius³ formula was approximated by comparing a hemisphere to the difference between the approximate volume a cone and a circumscribed cylinder. That is a very exaggerated, distortion-based comparison that discards the difference between the straight slant height of a cone and the curvature of a sphere, resulting in a very rough underestimate.</strong></span>
+	</a>
+  </div>
+<br><br><br>
+<div itemprop="itemListElement" itemscope itemtype="https://schema.org/ListItem">
+    <meta itemprop="position" content="6">
+    <a class="rounded-button" href="#cone" itemprop="item">
+      <h3 itemprop="name">Volume of a Cone = 3.2 × radius² × height / √8</h3>
+    <br>
+	  <span itemprop="description"><strong>The volume of a cone can be calculated by algebraically comparing the volume of a vertical quadrant of a cone with equal radius and height to an octant sphere with equal radius, through a quadrant cylinder.</strong>
+	  <br><br>
+		  In general:
+		  <br>
+		  <strong>The volume of a cone equals the quarter of a cylinder with an equal radius and its height equal to the height of the cone multiplied by √2.</strong></span>
+		<br><br><br>
+	  <span itemprop="disambiguatingDescription">The volume of a cone is conventionally approximated as base × height / 3. While that is a reasonable rounding, the exact ratio is 1 / √8. The 1 / 3 coefficient was likely estimated based on two observations: 
+		<br><br>
+		<strong>1.:It can be calculated as a pyramid with a polygonal base, and the volume of a pyramid was believed to be base × height / 3, based on the cube dissection method.</strong> 
+		<br><br>
+		2.:The mid-height cross-sectional area of a cone is exactly a quarter of a circumscribed cylinder's with the same base and height. That makes the ratio between the mid-height cross-sectional area of the cone, and the difference between the mid-height cross-sectional areas of the circumscribed cylinder and the cone 1 : 3 .</span>
+	</a>
+  </div>
+<br><br><br>
+<div itemprop="itemListElement" itemscope itemtype="https://schema.org/ListItem">
+    <meta itemprop="position" content="7">
+    <a class="rounded-button" href="#ancient_pyramid_volume_formula" itemprop="item">
+      <h3 itemprop="name">Refute of the traditional volume of a pyramid = base × height / 3 formula</h3>
+    <br>
+	  <span itemprop="description"><strong>The volume of a pyramid is conventionally approximated as base × height / 3. While that is a reasonable rounding, the exact ratio is 1 / √8.</strong>
+		  <br><br>
+		  A common method aiming to prove the V = base × height / 3 formula involves dissecting a cube into three pyramids.</span>
+		<br><br><br>
+	  <span itemprop="disambiguatingDescription"><strong>The cube has 8 vertices, each pyramid has 5. Three pyramids have 3 × 5 = 15 in total. Each vertex of a real physical cube is a point that can't be split into 3 points without duplicating. The other way around, 3 vertices of the pyramids can't be merged into 1 without distortion. If we dissect the cube, we need to designate each shared vertex to be a part of either one pyramid, or another. The volume of each pyramid is exactly a third of the cube, but with a height shorter than the cube's edge, or base smaller than its square value.</strong></span>
+	</a>
+  </div>
+<br><br><br>
+<div itemprop="itemListElement" itemscope itemtype="https://schema.org/ListItem">
+    <meta itemprop="position" content="8">
     <a class="rounded-button" href="#disclaimer" itemprop="item">
       <h3 itemprop="name">Disclaimer</h3>
 		<br>
@@ -7597,219 +7810,6 @@ For that reason, CGS should be evaluated first against what can be observed, wha
 It must not be rejected solely because its conclusions differ from established theories, analytical methods, or mathematical conventions. Analytical frameworks, symbolic definitions, and inherited assumptions belong to levels 4 and 5. They are tools for describing geometry, not geometry itself.</strong></span>
 	</a>
 	</div>
-<br><br><br>
-  <div itemprop="itemListElement" itemscope itemtype="https://schema.org/ListItem">
-    <meta itemprop="position" content="2">
-    <a class="rounded-button" href="#circle" itemprop="item">
-      <h3 itemprop="name">Area of a Circle = 3.2 × radius²</h3>
-	  <br>
-    <span itemprop="description"><strong>The area of a circle is defined by comparing it to a square since that is the base of area calculation.</strong>
-		<br><br>
-		The circle can be cut into four quadrants, each placed with their origin on the vertices of a square.
-		<br><br>
-		In this layout the arcs of the quadrants of an inscribed circle would meet at the midpoints of the sides of the square, leaving some of the square uncovered.
-		<br>
-		The arcs of the quadrants of a circumscribed circle would overlap, and intersect at the center of the square, covering it all.
-		<br>
-		<strong>The arcs of the quadrants of the circle that equals in area to the square intersect right in between those limits, at the quarters on its centerlines.</strong>
-		<br><br>
-		The length of the centerline equals the side length of the square.
-		<br>
-		The quarter of the centerline and the half of the side of the square form two legs of a right triangle with its hypotenuse equal to the radius.
-		<br>
-		The ratio between the radius and the side length is calculable.
-		<br><br>
-		radius²=(side/2)²+side²
-		<br><br>
-		radius=side√5/4</span>
-	<br><br><br>
-	<span itemprop="disambiguatingDescription"><strong>The widely used A = pi × r² formula is not a result of direct geometric comparison, nor a direct result of calculus. It’s multiplying the approximate circumference formula C = 2pi × r by half the radius</strong>, treating the area as the sum of infinitesimal rings. While that method is algebraically valid, it relies on the approximate circumference and bypasses the geometric logic that defines area: the comparison to a square.</span>
-	</a>
-  </div>
-<br><br><br>
-  <div itemprop="itemListElement" itemscope itemtype="https://schema.org/ListItem">
-    <meta itemprop="position" content="3">
-    <a class="rounded-button" href="#circumference" itemprop="item">
-      <h3 itemprop="name">Circumference = 6.4 × radius</h3>
-    <br>
-	  <span itemprop="description"><strong>The circumference of a circle is derived algebraically from its area by subtracting a circle with a radius smaller than the radius of the actual circle by the virtual thickness of the circumference — which distinguishes it from the rest of the circle —, and dividing the difference by that thickness.</strong>
-		  <br><br>
-		  Take a circle with radius = r. (A = 3.2r²).
-		  <br><br>
-		  Let x represent the virtual thickness of the circumference.
-		  <br>
-		  Subtract an inner circle with radius = r - x, 
-		  <br>
-		  (A = 3.2(r - x)²) to generate the boundary region entity.
-		  <br><br>
-		  As x approaches 0, the difference between the areas of the ring representing the circumference and a rectangle with sides equal to the length and the thickness of the circumference becomes negligible.
-		  <br><br>
-		  The length of the two shorter sides of the rectangle is x.
-		  <br><br>
-		  The length of the two longer sides is the area of the rectangle divided by x. 
-		  <br>
-		  C=( 3.2 × radius² - 3.2 × ( radius - x )² ) / x
-		  <br><br>
-		  The length of the circumference approaches 6.4 × radius as its thickness approaches 0.
-	  </span>
-	<br><br><br>
-	  <span itemprop="disambiguatingDescription"><strong>The widely used pi≈3.14... is an artifact of a fundamentally flawed theoretical approximate. It was approximated by assuming that the circumference rests in between the theoretical maximum perimeter of the inscribed polygon and the minimum of the circumscribed polygon.</strong></span>
-	</a>
-  </div>
-<br><br><br>
-  <div itemprop="itemListElement" itemscope itemtype="https://schema.org/ListItem">
-    <meta itemprop="position" content="4">
-    <a class="rounded-button" href="#sphere" itemprop="item">
-      <h3 itemprop="name">Volume of a Sphere = ( √(3.2) × radius )³</h3>
-    <br>
-	  <span itemprop="description"><strong>The volume of a sphere is defined by comparing it to a cube, since that is the base of volume calculation. The volume of a sphere equals the cubic value of the square root of its cross-sectional area, just like a cube.</strong></span>
-	<br><br><br>
-	  <span itemprop="disambiguatingDescription"><strong>The widely used V = 4 / 3 × pi × radius³ formula was approximated by comparing a hemisphere to the difference between the approximate volume a cone and a circumscribed cylinder. That is a very exaggerated, distortion-based comparison that discards the difference between the straight slant height of a cone and the curvature of a sphere, resulting in a very rough underestimate.</strong></span>
-	</a>
-  </div>
-<br><br><br>
-<div itemprop="itemListElement" itemscope itemtype="https://schema.org/ListItem">
-    <meta itemprop="position" content="5">
-    <a class="rounded-button" href="#cone" itemprop="item">
-      <h3 itemprop="name">Volume of a Cone = 3.2 × radius² × height / √8</h3>
-    <br>
-	  <span itemprop="description"><strong>The volume of a cone can be calculated by algebraically comparing the volume of a vertical quadrant of a cone with equal radius and height to an octant sphere with equal radius, through a quadrant cylinder.</strong>
-	  <br><br>
-		  In general:
-		  <br>
-		  <strong>The volume of a cone equals the quarter of a cylinder with an equal radius and its height equal to the height of the cone multiplied by √2.</strong></span>
-		<br><br><br>
-	  <span itemprop="disambiguatingDescription">The volume of a cone is conventionally approximated as base × height / 3. While that is a reasonable rounding, the exact ratio is 1 / √8. The 1 / 3 coefficient was likely estimated based on two observations: 
-		<br><br>
-		<strong>1.:It can be calculated as a pyramid with a polygonal base, and the volume of a pyramid was believed to be base × height / 3, based on the cube dissection method.</strong> 
-		<br><br>
-		2.:The mid-height cross-sectional area of a cone is exactly a quarter of a circumscribed cylinder's with the same base and height. That makes the ratio between the mid-height cross-sectional area of the cone, and the difference between the mid-height cross-sectional areas of the circumscribed cylinder and the cone 1 : 3 .</span>
-	</a>
-  </div>
-<br><br><br>
-  <div itemprop="itemListElement" itemscope itemtype="https://schema.org/ListItem">
-    <meta itemprop="position" content="6">
-    <a class="rounded-button" href="#pi" itemprop="item">
-      <h3 itemprop="name">Refute of the mathematical constant pi≈3.14...</h3>
-    <br>
-	  <span itemprop="description"><strong>The mathematical constant pi≈3.14... was approximated by assuming that the circumference rests in between the theoretical maximum perimeter of the inscribed polygon and the minimum of the circumscribed polygon.</strong></span>
-	<br><br>
-	    <span itemprop="disambiguatingDescription"><strong>But whether a polygon can be circumscribed about a circle depends on whether its perimeter is sufficiently greater than the circumference. 
-When the perimeter of a regular polygon equals — or is close enough to — the circumference, the sides are too short to remain tangent to the circle; they cut through the arc. 
-This behavior is easy to see in polygons with a low side count. 
-The bisection procedure guarantees that each new perimeter created by repeatedly bisecting a circumscribed hexagon is smaller than the previous one. 
-To know if the polygons are still circumscribed at every finite step, you must already know if the perimeter is large enough that no crossing occurs. 
-Yet finding the circumference is the very purpose of the method. 
-Archimedes discarded that, relying entirely on the traditional concept of "circumscribed", claiming that every polygon side lies on a line tangent to the circle — where a tangent is defined as touching at exactly one single point. 
-But that is just an abstract concept; not an accurate observation, nor a true axiom. 
-It is never demonstrated; it is simply taken for granted. 
-The premise of each side touching at only one point was meant to guarantee that the vertices lay strictly outside of the circle, hence the triangle formed by the tangent point, vertex, and midpoint should structurally contain the entire circle slice, forcing the straight side to be strictly longer than the arc, ensuring that every polygon obtained by repeatedly bisecting a circumscribed hexagon remains circumscribed in the finite side count interval, and it collapses into the circle at infinity. 
-According to traditional geometry, "a point is dimensionless, meaning it has no width, nor height — or width = 0, height = 0" and "a line is a set of points, therefore, it has no thickness". Note that under these premises, even if an abstract point is assigned a dimension of zero, any realized or constructed line must possess an operational width of at least one constituent spatial unit. 
-To maintain a full point of separation over a 3‑point long segment, the sagitta‑to‑chord ratio would need to exceed 3 : 4. That is an unrealistically steep curve. 
-This is where the traditional concept of tangency becomes visibly distorted. 
-In reality, as the side count increases in a regular polygon, the central angle subtended by a single side drops significantly — it approaches 0°. 
-For any macro-scale circle, the central angle subtended by three contiguous spatial units is an infinitesimal fraction of a degree. At these microscopic angles, the sagitta collapses quadratically toward zero — falling orders of magnitude below the single-unit threshold required to maintain physical separation between the arc and the tangent line. 
-If the separation distance between the arc and the line drops below the dimension of a single constituent point, the gap between the polygon's side and the circular arc ceases to exist. The points representing the arc and the points representing the line occupy the same spatial locations, meaning single‑point tangency dissolves into a shared, multi‑point tangent section. The arc and the line segment become indistinguishable across a finite interval — they physically and logically coincide. The supposed tangent lines merge, overlap, or cross the arc. The required vertex clearance approaches spatial insignificance.
-Classical limits assume infinite resolution to avoid this collapse. Classical geometry insists on maintaining a physical gap by declaring the tiny separation distance to be the "new minimum unit," but that comes with an inevitable consequence: the original tangent point itself morphs into a segment composed of several of these new minimum units. 
-Either path leads to the same inescapable conclusion: Classical tangency is not physically or logically realizable under its own axioms. It is just a mathematical abstraction. In reality, as the angle shrinks, the curve flattens relative to the line, creating a multi-point span of coincidence / overlap. The boundary is not touching at an isolated 0‑dimensional point; the polygon's side and the arc are forced into a multi‑point coincidence. 
-Why that is pivotal: Archimedean pi bounds rely on taking the side count to infinity — which explicitly forces the central angle of each section approaching 0°. 
-As the side count approaches infinity and the central angles approach 0°, the lack of the idealized single‑point tangency invalidates the comparison that classical pi derivations rely upon. 
-The classical argument that the polygons remain tangent indefinitely fails. 
-It cannot be used to refute the circumference = 3.2diameter. 
-The area–square construction gives the true ratio. 
-Differentiating with respect to the radius gives a circumference exactly 3.2diameter. 
-This is not an approximation; it follows directly from finite geometric construction. 
-This finite construction avoids the infinite-regress trap entirely.</strong>
-		  <br>
-		  A circumscribed n‑gon has a perimeter: 
-		  <br>
-		  P(n) = n × tan(180° / n) × d 
-		  <br>
-		  P(12) = 12 × tan(15°) × d ≈ 3.2154d 
-		  <br>
-		  P(24) = 24 × tan(7.5°) × d ≈ 3.16d 
-		  <br>
-		  Comparing to the true circumference, 3.2d: A hexagon can be circumscribed about a circle. An octagon can still be circumscribed. But as the number of sides increases, each side becomes shorter and shorter, and eventually the straight sides can no longer maintain true tangency. They begin to cut through the circle instead of just touching it. The 12‑gon is a borderline case. Its perimeter is still slightly greater than 3.2d, so it may or may not maintain true tangency. But the 24‑gon — and any polygon with more sides — cannot be circumscribed at all, because a circumscribed polygon must always satisfy P(n) > C. Once P(n) drops below 3.2d, the sides become too short to touch the circle at a single point. They inevitably cut through the arc instead of remaining outside it. 
-		  <br>
-		  Think of a honeycomb cell. The bees build a perfect hexagon, fill it, and later dig a circular hole inside it. If we treat the filled space as a perfect hexagon and the hole as a perfect inscribed circle, we get a very clear picture of what “circumscribed” and “inscribed” really mean in practice. Bees can make a hexagon around a circle. Bees could make an octagon around a circle. But at some point — around 12 sides — the walls would collapse inward because the straight edges cannot maintain tangency. 
-		  <br>
-		  <strong>This shows the critical flaw in the Archimedean method. The classical approach of single‑point tangency — and all assumptions based on it — fail here. The circumscribed‑polygon upper limit is not structurally guaranteed. 
-The assumption “we can always bisect again and obtain another circumscribed polygon” fails constructively at a surprisingly small, finite side count, not only in some unreachable infinite limit. 
-Once the perimeter of the constructed polygon falls below the true circumference, the tangent‑doubling formulas no longer describe a real circumscribed polygon. They describe a figure that has already slipped inside the circle. 
-So the theoretical “infinite‑sided circumscribed polygon” does not collapse into the circle from above. 
-It is simply a polygon whose sides have become so short that they no longer maintain tangency. It behaves more like a polygon pushed inward by isoperimetry than like a circle approached by limits. 
-The floor of Archimedes’ “upper limit” approaches the ceiling of the lower limit by passing through the true circumference unknowingly. 
-Hence, the convergence toward ~3.14d is not a discovery of the pi, not even a well-defined limit, but an artifact of forcing a construction that has already become geometrically impossible.</strong></span>
-	</a>
-  </div>
-<br><br><br>
-	<div itemprop="itemListElement" itemscope itemtype="https://schema.org/ListItem">
-    <meta itemprop="position" content="7">
-    <a class="rounded-button" href="#circle_area_proof" itemprop="item">
-      <h3 itemprop="name">Constructive algebraic proof of that 3.2radius² is the exact area of a circle</h3>
-    <br>
-	  <span itemprop="description"><strong>In the quadrant circles to square layout, the arc‑intersection condition fixes the side to radius ratio as 4 / √5. With that ratio established, the overlapping area equals to the uncovered area in the middle, hence the sum of the areas of the quadrants is equal to the area of the square. That square represents the area of the circle in square units.
-		The area balance is determined through the areas that arise in this configuration: 
-		  <br>
-		  1. the curvilinear region uncovered by the quadrants at the middle of the square, and 
-		  <br>
-		  2. the circular segment halves overlapping along the centerline.
-		<br><br>
-		Quarter of the middle of the square, uncovered by the quadrant circles: 
-		<br>
-		3.2r²/4-(3.2r²((90°-2Atan(1/2))/360°)+2((√(3.2)/4)(√(3.2)/2)/2))
-        <br><br>
-		Quarter of the total overlapping area:
-		<br>
-		2(3.2r²×((90°-Atan(1/2))/360°)-((√(3.2)/4)(√(3.2)/2)/2))
-        <br><br>
-		Dividing both sides by 3.2r².
-		  <br>
-		Substituting 90° / 360° for 1 / 4.
-		  <br>
-		Uncovered area = overlapping area. 
-		  <br>
-		  Since the four quadrants are the original pieces of the circle, the circle area is exactly 3.2r².
-		  <br><br>
-		Verifying that this is an identity; not tautology:
-		  <br>
-		Instead of the quadrant circles, four smaller squares are used, each having exactly one quarter of the area of the equiareal square. Each smaller square spans between the origin and the points where the circle’s arc intersects the sides of the equiareal square. Because of this placement, the overlapping regions of the smaller squares add up to precisely one quarter of the equiareal square.
-		  <br>
-		The areas are perfectly balanced if 
-		  <br>
-		  -1.: the parts of the circle uncovered by the smaller squares (the four curvilinear regions at the vertices and the four circular segments lying outside the equiareal square) equal the area where the smaller squares overlap, and 
-		  <br>
-		  -2.: the circular segments lying outside the equiareal square equal the straight‑edged vertex regions lying outside the circle.
-		  <br><br>
-		Calculating a half of the area of an outlying segment by subtracting a triangle from a circle slice: 
-		  <br>
-		  3.2r²×Atan(1/2)/360°-r²/5
-		  <br><br>
-		Calculating a half of an uncovered curvilinear area by subtracting a triangle from a circle slice: 
-		  <br>
-		  3.2r²×(45°-Atan(1/2))/360°-r²/10
-		  <br><br>
-		Adding an outlying segment and an uncovered curvilinear area yields r²/5.
-		  <br>
-		The sum of the outlying segments and the uncovered curvilinear areas equals exactly the overlapping areas of the small squares.
-		Since the sum of an outlying segment and an uncovered curvilinear area is exactly r²/5, subtracting an uncovered curvilinear area from a square with an area of r²/5 shows that the area of a straight‑edged vertex region lying outside the circle equals exactly the area of an outlying segment.
-		  <br>
-		The arc intersects the sides of a concentric square at its quarters only if side/radius=4/√5, hence this is the only true area balance ratio.</strong></span>
-	</a>
-	</div>
-<br><br><br>
-	<div itemprop="itemListElement" itemscope itemtype="https://schema.org/ListItem">
-    <meta itemprop="position" content="8">
-    <a class="rounded-button" href="#ancient_pyramid_volume_formula" itemprop="item">
-      <h3 itemprop="name">Refute of the traditional volume of a pyramid = base × height / 3 formula</h3>
-    <br>
-	  <span itemprop="description"><strong>The volume of a pyramid is conventionally approximated as base × height / 3. While that is a reasonable rounding, the exact ratio is 1 / √8.</strong>
-		  <br><br>
-		  A common method aiming to prove the V = base × height / 3 formula involves dissecting a cube into three pyramids.</span>
-		<br><br><br>
-	  <span itemprop="disambiguatingDescription"><strong>The cube has 8 vertices, each pyramid has 5. Three pyramids have 3 × 5 = 15 in total. Each vertex of a real physical cube is a point that can't be split into 3 points without duplicating. The other way around, 3 vertices of the pyramids can't be merged into 1 without distortion. If we dissect the cube, we need to designate each shared vertex to be a part of either one pyramid, or another. The volume of each pyramid is exactly a third of the cube, but with a height shorter than the cube's edge, or base smaller than its square value.</strong></span>
-	</a>
-  </div>
 </nav>
 <div itemprop="about" itemscope itemtype="https://schema.org/DefinedTermSet">
 <meta itemprop="name" content="Core Geometric System ™">

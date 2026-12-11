@@ -117,7 +117,7 @@
 </div>
 <main itemscope itemtype="https://schema.org/LearningResource https://schema.org/MathSolver" id="cgs">
 <meta itemprop="name" content="Core Geometric System ™">
-<meta itemprop="dateModified" content="2026-12-10T00:15:29+01:00">
+<meta itemprop="dateModified" content="2026-12-11T22:33:29+01:00">
 <meta itemprop="accessMode" content="mathOnVisual">
 <meta itemprop="accessMode" content="textual">
 <meta itemprop="accessMode" content="visual">
@@ -3298,7 +3298,89 @@ The volume of a cone equals the quarter of a cylinder with an equal radius and i
 </script>
 </div>
 </section>
-<br><br><br>
+<br><br>
+<section style="margin:12px" id="ancient_pyramid_volume_formula" itemprop="assesses" itemscope itemtype="https://schema.org/DefinedTerm">
+<meta itemprop="name" content="Traditional volume of a pyramid formula">
+<h3 itemprop="description">The volume of a cone or a pyramid is commonly approximated as base × height / 3. While that is a reasonable rounding, the exact ratio is 1 / √8.</h3>
+<br>
+<p itemprop="disambiguatingDescription">A common method aiming to prove the pyramid volume formula "V = base × height / 3" involves dissecting a cube into three pyramids. Here’s how it’s typically presented:</p>
+<br>
+<figure class="imgbox" itemprop="image" itemscope itemtype="https://schema.org/ImageObject">
+    <img class="center-fit" src="cubeDissection.jpeg" alt="Cube dissection">
+<div itemprop="creator" itemscope itemtype="https://schema.org/Person">
+<meta itemprop="familyName" content="Gaál">
+<meta itemprop="givenName" content="Sándor">
+</div>
+<div itemprop="copyrightHolder" itemscope itemtype="https://schema.org/Person">
+<meta itemprop="familyName" content="Gaál">
+<meta itemprop="givenName" content="Sándor">
+</div>
+<meta itemprop="copyrightNotice" content="® All rights reserved">
+<meta itemprop="copyrightYear" content="2026">
+<meta itemprop="creditText" content="Made with the help of Microsoft Copilot">
+<link itemprop="license" href="https://basic-geometry.pages.dev">
+<meta itemprop="acquireLicensePage" content="https://basic-geometry.pages.dev/privacy-policy">
+<meta itemprop="contentUrl" content="https://basic-geometry.pages.dev/cubeDissection.jpeg">
+</figure>
+<br>
+<p itemprop="description">Take a cube with an edge length of ( e ).
+<br><br>
+Volume of the cube: V = the cubic value of e.
+<br><br>
+Imagine dividing the cube into three square pyramids, each with:</p>
+<ul style="margin:6px" itemprop="description">
+	<li>base: one face of the cube, so the base area is the square value of e,</li>
+	<li>height: the edge of the cube, ( e ), since the apex of each pyramid is the cube’s vertex opposite the base, depending on the dissection.</li>
+</ul>
+<br>
+<p itemprop="description">A common dissection:
+<br><br>
+Choose one vertex of the cube as the apex.
+<br><br>
+Form three pyramids, each with this apex and a base on one of the three faces adjacent to that vertex.
+<br><br>
+Each pyramid has a base area of the square value of e, and height ( e ) (the distance from the apex to the base plane). 
+<br><br>
+Volume of each pyramid: V(pyramid) = e² × e / 3 = e³ / 3 
+<br><br>
+Since there are three pyramids, their total volume is e³. 
+<br>
+This equals the cube’s volume, suggesting the one third factor is correct.</p>
+<br>
+<h4 itemprop="disambiguatingDescription">The Vertex Assignment Problem is a critical flaw in this dissection when applied to a real, physical cube:</h4>
+<br>
+<p itemprop="disambiguatingDescription">When we cut the cube into three pyramids sharing a common vertex as the apex, the geometry seems clean in theory. But if you physically slice the cube, you have to decide where that vertex belongs.
+<br><br>
+<strong>The cube has 8 vertices, each pyramid has 5. Three pyramids have 3 × 5 = 15 in total.
+<br><br>
+Each vertex of a real physical cube is a point that can't be split into 3 points without duplicating. The other way around, 3 vertices of the pyramids can't be merged into 1 without distortion.</strong>
+<br>
+If we dissect the cube, we need to designate each shared vertex to be a part of either one pyramid, or another. 
+<br><br>
+Consequence: 
+<br><br>
+The volume of each pyramid is exactly a third of the cube, but with</p>
+<ul style="margin:6px" itemprop="disambiguatingDescription">
+	<li>a base smaller than e², or</li>
+	<li>a height shorter than e.</li>
+</ul>
+<br>
+<p itemprop="disambiguatingDescription">Their bases and heights are slightly adjusted due to the vertex assignment, undermining the proof’s simplicity.
+<br><br>
+If the solid pyramids'</p>
+<ul style="margin:6px" itemprop="disambiguatingDescription">
+	<li>base is e², and</li>
+	<li>height is e,</li>
+</ul>
+<p itemprop="disambiguatingDescription">then the volume of each pyramid has to be larger than 1 / 3 × base × height, because 3 such pyramids can't form a cube with the same edge length, because their vertices and faces can't occupy the same space simultaneously.
+<br><br>
+The vertices are the most obvious examples, but the same is true for the edges, the diagonals and the inner faces. 
+<br><br>
+<strong>The fact that the vertices of a real physical cube can't be split without duplicating and the vertices of the pyramids can't be merged into a single point without distortion proves that the conventional zero-dimensional point approach fails to accurately describe the physical reality.</strong>
+<br><br>
+Thus, the V = base × height / 3 formula, and its so-called "calculus-based proofs" are invalid.</p>
+	</section>
+<br><br><br><br>
 <section itemprop="usageInfo" itemscope itemtype="https://schema.org/Article" style="margin:12px" id="disclaimer">
 <div itemprop="author" itemscope itemtype="https://schema.org/Person">
 					<meta itemprop="familyName" content="Gaál">
@@ -5624,88 +5706,6 @@ document.getElementById('pyramid-base-edge').addEventListener('input', updatePyr
 document.getElementById('pyramid-height').addEventListener('input', updatePyramidVolume);
 </script>
 </div>
-</section>
-<br><br>
-<section style="margin:12px" id="ancient_pyramid_volume_formula" itemprop="assesses" itemscope itemtype="https://schema.org/DefinedTerm">
-<meta itemprop="name" content="Traditional volume of a pyramid formula">
-<h3 itemprop="description">The volume of a pyramid is commonly approximated as base × height / 3. While that is a reasonable rounding, the exact ratio is 1 / √8.</h3>
-<br>
-<p itemprop="disambiguatingDescription">A common method aiming to prove the pyramid volume formula "V = base × height / 3" involves dissecting a cube into three pyramids. Here’s how it’s typically presented:</p>
-<br>
-<figure class="imgbox" itemprop="image" itemscope itemtype="https://schema.org/ImageObject">
-    <img class="center-fit" src="cubeDissection.jpeg" alt="Cube dissection">
-<div itemprop="creator" itemscope itemtype="https://schema.org/Person">
-<meta itemprop="familyName" content="Gaál">
-<meta itemprop="givenName" content="Sándor">
-</div>
-<div itemprop="copyrightHolder" itemscope itemtype="https://schema.org/Person">
-<meta itemprop="familyName" content="Gaál">
-<meta itemprop="givenName" content="Sándor">
-</div>
-<meta itemprop="copyrightNotice" content="® All rights reserved">
-<meta itemprop="copyrightYear" content="2026">
-<meta itemprop="creditText" content="Made with the help of Microsoft Copilot">
-<link itemprop="license" href="https://basic-geometry.pages.dev">
-<meta itemprop="acquireLicensePage" content="https://basic-geometry.pages.dev/privacy-policy">
-<meta itemprop="contentUrl" content="https://basic-geometry.pages.dev/cubeDissection.jpeg">
-</figure>
-<br>
-<p itemprop="description">Take a cube with an edge length of ( e ).
-<br><br>
-Volume of the cube: V = the cubic value of e.
-<br><br>
-Imagine dividing the cube into three square pyramids, each with:</p>
-<ul style="margin:6px" itemprop="description">
-	<li>base: one face of the cube, so the base area is the square value of e,</li>
-	<li>height: the edge of the cube, ( e ), since the apex of each pyramid is the cube’s vertex opposite the base, depending on the dissection.</li>
-</ul>
-<br>
-<p itemprop="description">A common dissection:
-<br><br>
-Choose one vertex of the cube as the apex.
-<br><br>
-Form three pyramids, each with this apex and a base on one of the three faces adjacent to that vertex.
-<br><br>
-Each pyramid has a base area of the square value of e, and height ( e ) (the distance from the apex to the base plane). 
-<br><br>
-Volume of each pyramid: V(pyramid) = e² × e / 3 = e³ / 3 
-<br><br>
-Since there are three pyramids, their total volume is e³. 
-<br>
-This equals the cube’s volume, suggesting the one third factor is correct.</p>
-<br>
-<h4 itemprop="disambiguatingDescription">The Vertex Assignment Problem is a critical flaw in this dissection when applied to a real, physical cube:</h4>
-<br>
-<p itemprop="disambiguatingDescription">When we cut the cube into three pyramids sharing a common vertex as the apex, the geometry seems clean in theory. But if you physically slice the cube, you have to decide where that vertex belongs.
-<br><br>
-<strong>The cube has 8 vertices, each pyramid has 5. Three pyramids have 3 × 5 = 15 in total.
-<br><br>
-Each vertex of a real physical cube is a point that can't be split into 3 points without duplicating. The other way around, 3 vertices of the pyramids can't be merged into 1 without distortion.</strong>
-<br>
-If we dissect the cube, we need to designate each shared vertex to be a part of either one pyramid, or another. 
-<br><br>
-Consequence: 
-<br><br>
-The volume of each pyramid is exactly a third of the cube, but with</p>
-<ul style="margin:6px" itemprop="disambiguatingDescription">
-	<li>a base smaller than e², or</li>
-	<li>a height shorter than e.</li>
-</ul>
-<br>
-<p itemprop="disambiguatingDescription">Their bases and heights are slightly adjusted due to the vertex assignment, undermining the proof’s simplicity.
-<br><br>
-If the solid pyramids'</p>
-<ul style="margin:6px" itemprop="disambiguatingDescription">
-	<li>base is e², and</li>
-	<li>height is e,</li>
-</ul>
-<p itemprop="disambiguatingDescription">then the volume of each pyramid has to be larger than 1 / 3 × base × height, because 3 such pyramids can't form a cube with the same edge length, because their vertices and faces can't occupy the same space simultaneously.
-<br><br>
-The vertices are the most obvious examples, but the same is true for the edges, the diagonals and the inner faces. 
-<br><br>
-<strong>The fact that the vertices of a real physical cube can't be split without duplicating and the vertices of the pyramids can't be merged into a single point without distortion proves that the conventional zero-dimensional point approach fails to accurately describe the physical reality.</strong>
-<br><br>
-Thus, the V = base × height / 3 formula, and its so-called "calculus-based proofs" are invalid.</p>
 </section>
 <br><br><br>
 <section itemprop="mathExpression" itemscope itemtype="https://schema.org/SolveMathAction" id="frustum_pyramid">

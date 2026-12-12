@@ -117,7 +117,7 @@
 </div>
 <main itemscope itemtype="https://schema.org/LearningResource https://schema.org/MathSolver" id="cgs">
 <meta itemprop="name" content="Core Geometric System ™">
-<meta itemprop="dateModified" content="2026-12-11T22:33:29+01:00">
+<meta itemprop="dateModified" content="2026-12-12T19:22:29+01:00">
 <meta itemprop="accessMode" content="mathOnVisual">
 <meta itemprop="accessMode" content="textual">
 <meta itemprop="accessMode" content="visual">
@@ -2803,7 +2803,39 @@ Since the true ratio is exactly 3.2, and that is a rational number, then we can 
     });
 </script>
 </div>
+</section>
 <br><br>
+<section style="margin:12px" id="ancient_sphere_volume_formula" itemprop="assesses" itemscope itemtype="https://schema.org/DefinedTerm">
+<meta itemprop="name" content="Traditional volume of a sphere formula">
+<h3 itemprop="description">The volume of a sphere is commonly approximated as pi4r³ / 3.</h3>
+<br>
+<p itemprop="description">In the traditional approach, they took a hemisphere of radius = r, inscribed in a cylinder of radius = r and height = r, sliced them horizontally, and compared their horizontal slices at an arbitrary height h above the base:</p>
+<ul style="margin:6px" itemprop="description">
+    <li>Cylinder cross-section: A full circle of radius = r at any height.</li>
+	<li>Hemisphere cross-section: A horizontal cut at height h produces a circle of radius = √(r² - h²).</li>
+	​<li>Subtracting the hemisphere slice from the cylinder slice leaves a ring.</li>
+</ul>
+<br>
+<p itemprop="description">​Because the area of the remaining ring at every level mostly matched the cross-sectional area of an upside down cone with the same radius and height, the leftover space between the cylinder and the hemisphere was treated mathematically as a cone. 
+Since they calculated a cone's volume as base × height / 3, the hemisphere was calculated as the cylinder minus that cone:
+With base = pi × r² and height = r, that gives pi × r³ × 2/3 for the hemisphere and pi × r³ × 4/3 for the full sphere.</p>
+<br>
+<h4>Where Zero Thickness Bends the Picture</h4>
+<br>
+<p itemprop="disambiguatingDescription">Although the leftover volume between the cylinder and the hemisphere was mathematically treated like a cone, visually it does not look like a cone at all — the curved dome wall bends inward rather than tapering along a straight cone slope.
+<br>
+Traditional geometry bridges that gap using Cavalieri's principle, which states that equal cross-sectional area at every level necessarily means equal volume. 
+<br>
+But that equivalence rests heavily on the abstract concept of zero thickness: slices are infinitely thin planes, boundaries have zero width, and points of contact or overhang vanish in the limit. 
+<br>
+Once we introduce any thickness greater than 0 — even arbitrarily close to zero — that clean picture shifts. Slices carry real thickness, boundaries form finite bands or contact spans rather than zero-width lines, and small offsets or overhang margins matter. 
+<br><br>
+Enclosing slices in disks looks like an airtight overestimate that backs up the classical bound, yet there are catches: 
+<br>
+Under non-zero thickness conditions, band overhangs, and tiny offsets or alignment shifts complicate pure geometric containment. 
+<br>
+More importantly, the cylinder acts as an intermediate reference between the sphere and the cube baseline. <strong>An exhaustion overestimate built from disks necessarily results in a relative underestimate of the cylinder. That can flip a nominal sphere overestimate into an underestimate against the cube baseline.</strong></p>
+<br>
 <div itemprop="subjectOf" itemscope itemtype="http://schema.org/VideoObject">
 						<meta itemprop="name" content="The sphere experiment 2">
 						<div itemprop="about" itemscope itemtype="https://schema.org/Dataset">
@@ -3303,7 +3335,7 @@ The volume of a cone equals the quarter of a cylinder with an equal radius and i
 <meta itemprop="name" content="Traditional volume of a pyramid formula">
 <h3 itemprop="description">The volume of a cone or a pyramid is commonly approximated as base × height / 3. While that is a reasonable rounding, the exact ratio is 1 / √8.</h3>
 <br>
-<p itemprop="disambiguatingDescription">A common method aiming to prove the pyramid volume formula "V = base × height / 3" involves dissecting a cube into three pyramids. Here’s how it’s typically presented:</p>
+<p itemprop="description">A common method aiming to prove the pyramid volume formula "V = base × height / 3" involves dissecting a cube into three pyramids. Here’s how it’s typically presented:</p>
 <br>
 <figure class="imgbox" itemprop="image" itemscope itemtype="https://schema.org/ImageObject">
     <img class="center-fit" src="cubeDissection.jpeg" alt="Cube dissection">
@@ -7624,8 +7656,35 @@ document.getElementById('frustum-cone-height').addEventListener('input', updateF
 	</a>
   </div>
 <br><br><br>
-  <div itemprop="itemListElement" itemscope itemtype="https://schema.org/ListItem">
+	<div itemprop="itemListElement" itemscope itemtype="https://schema.org/ListItem">
     <meta itemprop="position" content="3">
+    <a class="rounded-button" href="#circumference" itemprop="item">
+      <h3 itemprop="name">Circumference = 6.4 × radius</h3>
+    <br>
+	  <span itemprop="description"><strong>The circumference of a circle is derived algebraically from its area by subtracting a circle with a radius smaller than the radius of the actual circle by the virtual thickness of the circumference — which distinguishes it from the rest of the circle —, and dividing the difference by that thickness.</strong>
+		  <br><br>
+		  Take a circle with radius = r. (A = 3.2r²).
+		  <br><br>
+		  Let x represent the virtual thickness of the circumference.
+		  <br>
+		  Subtract an inner circle with radius = r - x, 
+		  <br>
+		  (A = 3.2(r - x)²) to generate the boundary region entity.
+		  <br><br>
+		  As x approaches 0, the difference between the areas of the ring representing the circumference and a rectangle with sides equal to the length and the thickness of the circumference becomes negligible.
+		  <br><br>
+		  The length of the two shorter sides of the rectangle is x.
+		  <br><br>
+		  The length of the two longer sides is the area of the rectangle divided by x. 
+		  <br>
+		  C=( 3.2 × radius² - 3.2 × ( radius - x )² ) / x
+		  <br><br>
+		  The length of the circumference approaches 6.4 × radius as its thickness approaches 0.</span>
+	</a>
+  </div>
+<br><br><br>
+  <div itemprop="itemListElement" itemscope itemtype="https://schema.org/ListItem">
+    <meta itemprop="position" content="4">
     <a class="rounded-button" href="#pi" itemprop="item">
       <h3 itemprop="name">Refute of the mathematical constant pi≈3.14...</h3>
     <br>
@@ -7680,81 +7739,67 @@ Hence, the convergence toward ~3.14d is not a discovery of the pi, not even a we
 	</a>
   </div>
 <br><br><br>
-  <div itemprop="itemListElement" itemscope itemtype="https://schema.org/ListItem">
-    <meta itemprop="position" content="4">
-    <a class="rounded-button" href="#circumference" itemprop="item">
-      <h3 itemprop="name">Circumference = 6.4 × radius</h3>
-    <br>
-	  <span itemprop="description"><strong>The circumference of a circle is derived algebraically from its area by subtracting a circle with a radius smaller than the radius of the actual circle by the virtual thickness of the circumference — which distinguishes it from the rest of the circle —, and dividing the difference by that thickness.</strong>
-		  <br><br>
-		  Take a circle with radius = r. (A = 3.2r²).
-		  <br><br>
-		  Let x represent the virtual thickness of the circumference.
-		  <br>
-		  Subtract an inner circle with radius = r - x, 
-		  <br>
-		  (A = 3.2(r - x)²) to generate the boundary region entity.
-		  <br><br>
-		  As x approaches 0, the difference between the areas of the ring representing the circumference and a rectangle with sides equal to the length and the thickness of the circumference becomes negligible.
-		  <br><br>
-		  The length of the two shorter sides of the rectangle is x.
-		  <br><br>
-		  The length of the two longer sides is the area of the rectangle divided by x. 
-		  <br>
-		  C=( 3.2 × radius² - 3.2 × ( radius - x )² ) / x
-		  <br><br>
-		  The length of the circumference approaches 6.4 × radius as its thickness approaches 0.
-	  </span>
-	<br><br><br>
-	  <span itemprop="disambiguatingDescription"><strong>The widely used pi≈3.14... is an artifact of a fundamentally flawed theoretical approximate. It was approximated by assuming that the circumference rests in between the theoretical maximum perimeter of the inscribed polygon and the minimum of the circumscribed polygon.</strong></span>
-	</a>
-  </div>
-<br><br><br>
-  <div itemprop="itemListElement" itemscope itemtype="https://schema.org/ListItem">
+    <div itemprop="itemListElement" itemscope itemtype="https://schema.org/ListItem">
     <meta itemprop="position" content="5">
     <a class="rounded-button" href="#sphere" itemprop="item">
       <h3 itemprop="name">Volume of a Sphere = ( √(3.2) × radius )³</h3>
     <br>
 	  <span itemprop="description"><strong>The volume of a sphere is defined by comparing it to a cube, since that is the base of volume calculation. The volume of a sphere equals the cubic value of the square root of its cross-sectional area, just like a cube.</strong></span>
 	<br><br><br>
-	  <span itemprop="disambiguatingDescription"><strong>The widely used V = 4 / 3 × pi × radius³ formula was approximated by comparing a hemisphere to the difference between the approximate volume a cone and a circumscribed cylinder. That is a very exaggerated, distortion-based comparison that discards the difference between the straight slant height of a cone and the curvature of a sphere, resulting in a very rough underestimate.</strong></span>
+	  <span itemprop="disambiguatingDescription">The volume of a sphere is commonly approximated as pi4r³ / 3.
+<br>
+In the traditional approach, they took a hemisphere of radius = r, inscribed in a cylinder of radius = r and height = r, sliced them horizontally, and compared their horizontal slices at an arbitrary height h above the base:
+<br>
+- Cylinder cross-section: A full circle of radius = r at any height. 
+<br>
+​- Hemisphere cross-section: A horizontal cut at height h produces a circle of radius = √(r² - h²). 
+<br>
+​- Subtracting the hemisphere slice from the cylinder slice leaves a ring. 
+<br>
+​Because the area of the remaining ring at every level mostly matched the cross-sectional area of an upside down cone with the same radius and height, the leftover space between the cylinder and the hemisphere was treated mathematically as a cone. 
+Since they calculated a cone's volume as base × height / 3, the hemisphere was calculated as the cylinder minus that cone:
+With base = pi × r² and height = r, that gives pi × r³ × 2/3 for the hemisphere and pi × r³ × 4/3 for the full sphere. 
+<br>
+Although the leftover volume between the cylinder and the hemisphere was mathematically treated like a cone, visually it does not look like a cone at all — the curved dome wall bends inward rather than tapering along a straight cone slope.
+Traditional geometry bridges that gap using Cavalieri's principle, which states that equal cross-sectional area at every level necessarily means equal volume. But that equivalence rests heavily on the abstract concept of zero thickness: slices are infinitely thin planes, boundaries have zero width, and points of contact or overhang vanish in the limit. 
+Once we introduce any thickness greater than 0 — even arbitrarily close to zero — that clean picture shifts. Slices carry real thickness, boundaries form finite bands or contact spans rather than zero-width lines, and small offsets or overhang margins matter. 
+<br>
+Enclosing slices in disks looks like an airtight overestimate that backs up the classical bound, yet there are catches: 
+Under non-zero thickness conditions, band overhangs, and tiny offsets or alignment shifts complicate pure geometric containment. 
+More importantly, the cylinder acts as an intermediate reference between the sphere and the cube baseline. <strong>An exhaustion overestimate built from disks necessarily results in a relative underestimate of the cylinder. That can flip a nominal sphere overestimate into an underestimate against the cube baseline.</strong>
+</span>
 	</a>
   </div>
 <br><br><br>
 <div itemprop="itemListElement" itemscope itemtype="https://schema.org/ListItem">
     <meta itemprop="position" content="6">
     <a class="rounded-button" href="#cone" itemprop="item">
-      <h3 itemprop="name">Volume of a Cone = 3.2 × radius² × height / √8</h3>
+      <h3 itemprop="name">Volume of a Cone or a Pyramid = base × height / √8</h3>
     <br>
 	  <span itemprop="description"><strong>The volume of a cone can be calculated by algebraically comparing the volume of a vertical quadrant of a cone with equal radius and height to an octant sphere with equal radius, through a quadrant cylinder.</strong>
 	  <br><br>
 		  In general:
 		  <br>
-		  <strong>The volume of a cone equals the quarter of a cylinder with an equal radius and its height equal to the height of the cone multiplied by √2.</strong></span>
+		  <strong>The volume of a cone equals the quarter of a cylinder with an equal radius and its height equal to the height of the cone multiplied by √2.
+		  <br>
+		  The volume of a pyramid can be calculated with the tapering ratio of a cone.</strong></span>
 		<br><br><br>
-	  <span itemprop="disambiguatingDescription">The volume of a cone is commonly approximated as base × height / 3. While that is a reasonable rounding, the exact ratio is 1 / √8. The 1 / 3 coefficient was likely estimated based on two observations: 
-		<br><br>
-		<strong>1.:It can be calculated as a pyramid with a polygonal base, and the volume of a pyramid was believed to be base × height / 3, based on the cube dissection method.</strong> 
-		<br><br>
-		2.:The mid-height cross-sectional area of a cone is exactly a quarter of a circumscribed cylinder's with the same base and height. That makes the ratio between the mid-height cross-sectional area of the cone, and the difference between the mid-height cross-sectional areas of the circumscribed cylinder and the cone 1 : 3 .</span>
-	</a>
-  </div>
-<br><br><br>
-  <div itemprop="itemListElement" itemscope itemtype="https://schema.org/ListItem">
-    <meta itemprop="position" content="7">
-    <a class="rounded-button" href="#ancient_pyramid_volume_formula" itemprop="item">
-      <h3 itemprop="name">Refute of the traditional volume of a pyramid = base × height / 3 formula</h3>
-    <br>
-	  <span itemprop="description"><strong>The volume of a pyramid is commonly approximated as base × height / 3. While that is a reasonable rounding, the exact ratio is 1 / √8.</strong>
+	  <span itemprop="disambiguatingDescription">The volume of a cone or a pyramid is commonly approximated as base × height / 3. While that is a reasonable rounding, the exact ratio is 1 / √8. 
 		  <br><br>
-		  A common method aiming to prove the V = base × height / 3 formula involves dissecting a cube into three pyramids.</span>
-		<br><br><br>
-	  <span itemprop="disambiguatingDescription"><strong>The cube has 8 vertices, each pyramid has 5. Three pyramids have 3 × 5 = 15 in total. Each vertex of a real physical cube is a point that can't be split into 3 points without duplicating. The other way around, 3 vertices of the pyramids can't be merged into 1 without distortion. If we dissect the cube, we need to designate each shared vertex to be a part of either one pyramid, or another. The volume of each pyramid is exactly a third of the cube, but with a height shorter than the cube's edge, or base smaller than its square value.</strong></span>
+		  A common method aiming to prove the V = base × height / 3 formula involves dissecting a cube into three pyramids. Imagine dividing the cube into three square pyramids, each with:
+<br>
+- base: one face of the cube, so the base area is the square value of e,
+<br>
+- height: the edge of the cube, ( e ), since the apex of each pyramid is the cube’s vertex opposite the base, depending on the dissection.
+<br>
+Choose one vertex of the cube as the apex. Form three pyramids, each with this apex and a base on one of the three faces adjacent to that vertex. Each pyramid has a base area of the square value of e, and height ( e ) (the distance from the apex to the base plane).
+<br>
+Volume of each pyramid: V(pyramid) = e² × e / 3 = e³ / 3 Since there are three pyramids, their total volume is e³. This equals the cube’s volume, suggesting the one third factor is correct.<strong>The cube has 8 vertices, each pyramid has 5. Three pyramids have 3 × 5 = 15 in total. Each vertex of a real physical cube is a point that can't be split into 3 points without duplicating. The other way around, 3 vertices of the pyramids can't be merged into 1 without distortion. If we dissect the cube, we need to designate each shared vertex to be a part of either one pyramid, or another. The volume of each pyramid is exactly a third of the cube, but with a height shorter than the cube's edge, or base smaller than its square value.</strong></span>
 	</a>
   </div>
 <br><br><br>
 <div itemprop="itemListElement" itemscope itemtype="https://schema.org/ListItem">
-    <meta itemprop="position" content="8">
+    <meta itemprop="position" content="7">
     <a class="rounded-button" href="#disclaimer" itemprop="item">
       <h3 itemprop="name">Disclaimer</h3>
 		<br>

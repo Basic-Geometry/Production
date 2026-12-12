@@ -601,10 +601,20 @@
 			"disambiguatingDescription": "The V = 4 / 3 × pi × radius³ formula is a very rough underestimate.",
 			"featureList": "Explain why the traditional volume of a sphere = 4 / 3 × pi × radius³ formula is wrong.",
 			"steps": [
-				"The V = 4 / 3 × pi × radius³ formula was approximated by comparing a hemisphere to the difference between the approximate volume a cone and a circumscribed cylinder.", 
-				"A sphere is round, while the slant height of a cone is straight. The traditional method ignores the difference between the straight slant height of a cone and the curvature of a sphere, because it assumes that the volumes are consistent in each horizontal slice. That is exaggerated and distorts the result.",
-				"The wrong result was justified with a method called exhaustion, which rests on the same flawed polygon-approximation that gave the pi."
-			],
+				"In the traditional approach, they took a hemisphere of radius = r, inscribed in a cylinder of radius = r and height = r, sliced them horizontally, and compared their horizontal slices at an arbitrary height h above the base.",
+"Cylinder cross-section: A full circle of radius = r at any height.",
+"Hemisphere cross-section: A horizontal cut at height h produces a circle of radius = √(r² - h²).",
+"Subtracting the hemisphere slice from the cylinder slice leaves a ring.",
+"Because the area of the remaining ring at every level mostly matched the cross-sectional area of an upside down cone with the same radius and height, the leftover space between the cylinder and the hemisphere was treated mathematically as a cone.",
+"Since they calculated a cone's volume as base × height / 3, the hemisphere was calculated as the cylinder minus that cone.",
+"With base = pi × r² and height = r, that gives pi × r³ × 2/3 for the hemisphere and pi × r³ × 4/3 for the full sphere.",
+"Although the leftover volume between the cylinder and the hemisphere was mathematically treated like a cone, visually it does not look like a cone at all — the curved dome wall bends inward rather than tapering along a straight cone slope.",
+"Traditional geometry bridges that gap using Cavalieri's principle, which states that equal cross-sectional area at every level necessarily means equal volume. But that equivalence rests heavily on the abstract concept of zero thickness: slices are infinitely thin planes, boundaries have zero width, and points of contact or overhang vanish in the limit.",
+"Once we introduce any thickness greater than 0 — even arbitrarily close to zero — that clean picture shifts. Slices carry real thickness, boundaries form finite bands or contact spans rather than zero-width lines, and small offsets or overhang margins matter.",
+"Enclosing slices in disks looks like an airtight overestimate that backs up the classical bound, yet there are catches.", 
+"Under non-zero thickness conditions, band overhangs, and tiny offsets or alignment shifts complicate pure geometric containment.",
+"More importantly, the cylinder acts as an intermediate reference between the sphere and the cube baseline. <strong>An exhaustion overestimate built from disks necessarily results in a relative underestimate of the cylinder. That can flip a nominal sphere overestimate into an underestimate against the cube baseline."
+],
 			"output_schema": {
 				"type": "string",
 				"description": "Text explanation of why the traditional volume of a sphere = 4 / 3 × pi × radius³ formula is wrong."
@@ -977,5 +987,5 @@
     "background_color": "#000000",
     "display": "standalone",
     "version": "3.2",
-    "manifest_version": "2.9.0"
+    "manifest_version": "2.9.1"
 }

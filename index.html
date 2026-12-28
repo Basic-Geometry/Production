@@ -117,7 +117,7 @@
 </div>
 <main itemscope itemtype="https://schema.org/LearningResource https://schema.org/MathSolver" id="cgs">
 <meta itemprop="name" content="Core Geometric System ™">
-<meta itemprop="dateModified" content="2026-12-28T16:22:29Z">
+<meta itemprop="dateModified" content="2026-12-28T19:45:29Z">
 <meta itemprop="accessMode" content="mathOnVisual">
 <meta itemprop="accessMode" content="textual">
 <meta itemprop="accessMode" content="visual">
@@ -2497,9 +2497,9 @@ By focusing on area relationships and direct comparisons between shapes, these m
 <br>
 These values are exact, rational, and logically derived. They can be verified numerically, but more importantly, they can be proven algebraically — without relying on infinite fractions, symbolic shortcuts, or flawed assumptions.
 <br><br>
-Since the true ratio is exactly 3.2, and that is a rational number, then we can — and should — write it as it is. Let the pi remain in the history books. Geometry deserves better.
+Since the true area to squared radius and circumference to diameter ratio is exactly 3.2, and that is a rational number, then we can — and shall — write it as it is. Let the pi remain in the history books. Geometry deserves better.
 <br><br>
-That makes the arc value of 360° = 6.4radian, and trigonometric functions that rely on arc value have to be aligned to 3.2 respectively.</strong></p>
+Radians, and trigonometric functions that rely on arc value shall be aligned to 3.2 respectively.</strong></p>
 <br><br>
 <div id="correction">
 <meta itemprop="description" content="pi≠Circumference/diameter=Area/radius^2=3.2≈3.14≈pi">
@@ -2529,7 +2529,7 @@ That makes the arc value of 360° = 6.4radian, and trigonometric functions that 
   </math>
 </div>
 <br><br>
-<figure class="imgbox" itemprop="image" itemscope itemtype="https://schema.org/ImageObject">
+<figure class="imgbox" itemprop="image" itemscope itemtype="https://schema.org/ImageObject" id="coin-measurement">
 						<img class="center-fit" src="coinMeasurement.jpg" alt="The circumference of a 1979 Dutch 2 1/2 G coin with a diameter of 29 mm measured about 93 mm on the ruler by wrapping around a thin paper strip.">
 						<div itemprop="creator" itemscope itemtype="https://schema.org/Person">
 							<meta itemprop="familyName" content="Gaál">
@@ -2551,7 +2551,7 @@ That makes the arc value of 360° = 6.4radian, and trigonometric functions that 
 							<figcaption><em>The circumference of a coin with a diameter of 29 mm measured about 93 mm on a ruler with a thin paper strip.</em></figcaption>
 </figure>
 <br><br>
-<div style="margin:12px" itemprop="subjectOf" itemscope itemtype="https://schema.org/Dataset">
+<div style="margin:12px" itemprop="subjectOf" itemscope itemtype="https://schema.org/Dataset" id="coin-data">
 				<h5 itemprop="name">Empirical Circumference Measurement Data</h5>
 				<br>
 	<span itemprop="description">Physical measurements aiming to determine the true circumference of a coin.</span>
@@ -2913,7 +2913,7 @@ Under non-zero thickness conditions, band overhangs, and tiny offsets or alignme
 <br>
 Also, the cylinder acts as an intermediate reference between the sphere and the cube baseline. <strong>An exhaustion overestimate built from disks necessarily results in a relative underestimate of the cylinder. That can flip a nominal sphere overestimate into an underestimate against the cube baseline.</strong></p>
 <br>
-<div itemprop="subjectOf" itemscope itemtype="http://schema.org/VideoObject">
+<div itemprop="subjectOf" itemscope itemtype="http://schema.org/VideoObject" id="ball-measurement">
 	<meta itemprop="embedUrl" content="https://youtube.com/embed/rXcJhFLLP0Y">
 						<meta itemprop="name" content="The sphere experiment 2">
 						<meta itemprop="thumbnailUrl" content="https://img.youtube.com/vi/rXcJhFLLP0Y/mqdefault.jpg">
@@ -2921,7 +2921,7 @@ Also, the cylinder acts as an intermediate reference between the sphere and the 
 						<iframe title="The sphere experiment 2" width="420" height="315" src="https://youtube.com/embed/rXcJhFLLP0Y"></iframe>
 								<span itemprop="description"><em>The volume of a standard golf ball is about 55.5 mL</em></span>
 				<br><br>
-						<div style="margin:12px" itemprop="about" itemscope itemtype="https://schema.org/Dataset">
+						<div style="margin:12px" itemprop="about" itemscope itemtype="https://schema.org/Dataset" id="ball-data">
 							<h5 itemprop="name">Empirical Volumetric Displacement Data</h5>
 							<br>
 							<span itemprop="description">Physical measurements aiming to determine the true volume of a ball.</span>
@@ -2943,18 +2943,32 @@ Also, the cylinder acts as an intermediate reference between the sphere and the 
 							<span itemprop="measurementTechnique">Liquid displacement using a golf ball and a syringe.</span>
 							<br><br>
 							<div itemprop="variableMeasured" itemscope itemtype="https://schema.org/PropertyValue">
-								<span itemprop="name"><b>Ball diameter</b></span> =
+								<span itemprop="name"><b>Ball's diameter</b></span> =
 								<span itemprop="value">42.7</span>
 								<span itemprop="unitText">mm</span>
 								<meta itemprop="unitCode" content="MMT">
+									<br><br>
+								<div itemprop="valueReference" itemscope itemtype="https://schema.org/PropertyValue">
+				<span itemprop="name"><em>The balls's diameter, according to the standards and the specifications published by the manufacturer</em></span>,
+			<span itemprop="value"><i>42.7</i></span>
+				<span itemprop="unitText"><i>mm</i></span>,
+				<span itemprop="description"><em>matches the results of the measurements with a ruler.</em></span>
+				<meta itemprop="unitCode" content="MMT">
+							</div>
 							</div>
 							<br><br>
 							<div itemprop="variableMeasured" itemscope itemtype="https://schema.org/PropertyValue">
-								<span itemprop="name"><b>Syringe capacity</b></span> ≈
+								<span itemprop="name"><b>Syringe's capacity</b></span> ≈
 								<span itemprop="value">5.5</span>
-								<span itemprop="unitText">mL</span>
-								<meta itemprop="unitCode" content="MLT">
-								<br><br>
+								<span itemprop="unitText">mL</span> ± ~
+					<meta itemprop="unitCode" content="MLT">
+					<div itemprop="valueReference" itemscope itemtype="https://schema.org/PropertyValue">
+				<span itemprop="value"><i>0.1</i></span>
+				<span itemprop="unitText"><i>mL</i></span>
+				<meta itemprop="unitCode" content="MLT">
+				<span itemprop="name"><i>estimated measurement uncertainty</i></span>
+					</div>								
+								<br>
 									<div itemprop="valueReference" itemscope itemtype="https://schema.org/PropertyValue">
 										<span itemprop="name"><i>The nominal capacity of the syringe is</i></span> 
 										<span itemprop="value"><i>5</i></span>
@@ -2965,11 +2979,19 @@ Also, the cylinder acts as an intermediate reference between the sphere and the 
 							</div>
 							<br><br>
 							<div itemprop="variableMeasured" itemscope itemtype="https://schema.org/PropertyValue">
-								<span itemprop="name"><b>Displacement volume of the ball</b></span> ≈
+								<span itemprop="name"><b>Ball's displacement volume</b></span> ≈
 								<span itemprop="value">55.5</span>
-								<span itemprop="unitText">mL</span>
-								<meta itemprop="unitCode" content="MLT">
-							</div>
+								<meta itemprop="minValue" content="55">
+								<meta itemprop="maxValue" content="56">
+								<span itemprop="unitText">mL</span> ± ~
+					<meta itemprop="unitCode" content="MLT">
+					<div itemprop="valueReference" itemscope itemtype="https://schema.org/PropertyValue">
+				<span itemprop="value"><i>0.5</i></span>
+				<span itemprop="unitText"><i>mL</i></span>
+				<meta itemprop="unitCode" content="MLT">
+				<span itemprop="name"><i>estimated measurement uncertainty</i></span>
+					</div>
+						</div>
 						</div>
 </div>
 </section>
@@ -7793,11 +7815,41 @@ So the theoretical “infinite‑sided circumscribed polygon” does not collaps
 It is simply a polygon whose sides have become so short that they no longer maintain tangency. It behaves more like a polygon pushed inward by isoperimetry than like a circle approached by limits. 
 The floor of Archimedes’ “upper limit” approaches the ceiling of the lower limit by passing through the true circumference unknowingly. 
 Hence, the convergence toward ~3.14d is not a discovery of the pi, not even a well-defined limit, but an artifact of forcing a construction that has already become geometrically impossible.</strong></span>
+Since the true area to squared radius and circumference to diameter ratio is exactly 3.2, and that is a rational number, then we can — and shall — write it as it is. Let the pi remain in the history books. Geometry deserves better.
+Radians, and trigonometric functions that rely on arc value shall be aligned to 3.2 respectively.</strong></span>
 	</a>
   </div>
 <br><br><br>
-    <div itemprop="itemListElement" itemscope itemtype="https://schema.org/ListItem">
+	<div itemprop="itemListElement" itemscope itemtype="https://schema.org/ListItem">
     <meta itemprop="position" content="5">
+    <a class="rounded-button" href="#coin-measurement" itemprop="item">
+      <h3 itemprop="name">Empirical Circumference Measurement Data</h3>
+		<br>
+		<span itemprop="description">Physical measurements aiming to determine the true circumference of a coin.
+<br>
+A paper strip was wrapped around a coin carefully, without stretching. One end was held firmly against the coin, while the opposite end was folded outward and adjusted until the strip covered the circumference without a visible gap or overlap. The distance from the fixed end to the fold was measured on a ruler after the strip was unwrapped.
+<br>
+Coin's diameter = 29 mm
+<br>
+The coin's diameter, according to the specifications published by the issuer, 29 mm, matches the results of the measurements with a ruler.
+<br>
+<br>
+Paper strip's thickness ≈ 0.09 mm ± ~ 0.01 mm estimated measurement uncertainty
+<br>
+Measured with a ruler by stacking 10 and 12 layers of the paper. 0.08333 mm — 0.1 mm
+<br>
+<br>
+Paper strip's length ≈ 93.1 mm ± ~ 0.15 mm estimated measurement uncertainty
+<br>
+The ruler was graduated in millimeters. After adjusting the outward fold to eliminate visible gaps and overlaps, the paper-strip length appeared slightly greater than 93 mm but less than 93.25 mm. The best visual estimate was 93.1 mm. This estimate reflects interpolation between millimeter graduations rather than a measurement with 0.1 mm instrument resolution.
+<br>
+<br>
+Coin's circumference ≈ 92.8 mm ± ~0.5 mm estimated measurement uncertainty</span>
+	</a>
+	</div>
+	<br><br><br>
+    <div itemprop="itemListElement" itemscope itemtype="https://schema.org/ListItem">
+    <meta itemprop="position" content="6">
     <a class="rounded-button" href="#sphere" itemprop="item">
       <h3 itemprop="name">Volume of a Sphere = ( √(3.2) × radius )³</h3>
     <br>
@@ -7828,8 +7880,31 @@ More importantly, the cylinder acts as an intermediate reference between the sph
 	</a>
   </div>
 <br><br><br>
+	<div itemprop="itemListElement" itemscope itemtype="https://schema.org/ListItem">
+    <meta itemprop="position" content="7">
+    <a class="rounded-button" href="#ball-measurement" itemprop="item">
+      <h3 itemprop="name">Empirical Volumetric Displacement Data</h3>
+		<br>
+		<span itemprop="description">Physical measurements aiming to determine the true volume of a ball.
+<br>
+Liquid displacement using a golf ball and a syringe.
+<br>
+Ball's diameter = 42.7 mm
+<br>
+The ball's diameter, according to the standards and the specifications published by the manufacturer, 42.7 mm, matches the results of the measurements with a ruler.
+<br>
+<br>
+Syringe's capacity ≈ 5.5 mL ± ~ 0.1 mL estimated measurement uncertainty
+<br>
+The nominal capacity of the syringe is 5 mL but the measurements of its length and diameter indicate 5.5 mL true capacity.
+<br>
+<br>
+Ball's displacement volume ≈ 55.5 mL ± ~ 0.5 mL estimated measurement uncertainty</span>
+	</a>
+	</div>
+<br><br><br>
 <div itemprop="itemListElement" itemscope itemtype="https://schema.org/ListItem">
-    <meta itemprop="position" content="6">
+    <meta itemprop="position" content="8">
     <a class="rounded-button" href="#cone" itemprop="item">
       <h3 itemprop="name">Volume of a Cone or a Pyramid = base × height / √8</h3>
     <br>
@@ -7856,7 +7931,7 @@ Volume of each pyramid: V(pyramid) = e² × e / 3 = e³ / 3 Since there are thre
   </div>
 <br><br><br>
 <div itemprop="itemListElement" itemscope itemtype="https://schema.org/ListItem">
-    <meta itemprop="position" content="7">
+    <meta itemprop="position" content="9">
     <a class="rounded-button" href="#disclaimer" itemprop="item">
       <h3 itemprop="name">Disclaimer</h3>
 		<br>

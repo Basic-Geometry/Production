@@ -117,7 +117,7 @@
 </div>
 <main itemscope itemtype="https://schema.org/LearningResource https://schema.org/MathSolver" id="cgs">
 <meta itemprop="name" content="Core Geometric System ™">
-<meta itemprop="dateModified" content="2026-12-27T21:45:29Z">
+<meta itemprop="dateModified" content="2026-12-28T16:22:29Z">
 <meta itemprop="accessMode" content="mathOnVisual">
 <meta itemprop="accessMode" content="textual">
 <meta itemprop="accessMode" content="visual">
@@ -2497,7 +2497,37 @@ By focusing on area relationships and direct comparisons between shapes, these m
 <br>
 These values are exact, rational, and logically derived. They can be verified numerically, but more importantly, they can be proven algebraically — without relying on infinite fractions, symbolic shortcuts, or flawed assumptions.
 <br><br>
-Since the true ratio is exactly 3.2, and that is a rational number, then we can — and should — write it as it is. Let the pi remain in the history books. Geometry deserves better.</strong></p>
+Since the true ratio is exactly 3.2, and that is a rational number, then we can — and should — write it as it is. Let the pi remain in the history books. Geometry deserves better.
+<br><br>
+That makes the arc value of 360° = 6.4radian, and trigonometric functions that rely on arc value have to be aligned to 3.2 respectively.</strong></p>
+<br><br>
+<div id="correction">
+<meta itemprop="description" content="pi≠Circumference/diameter=Area/radius^2=3.2≈3.14≈pi">
+<math xmlns="http://www.w3.org/1998/Math/MathML">
+    <mrow>
+      <mtext>pi</mtext>
+	<mo>≠</mo>
+		<mfrac>
+        <mrow><mtext>Circumference</mtext></mrow>
+        <mrow><mtext>diameter</mtext></mrow>
+		</mfrac>
+		<mo>=</mo>
+      <mfrac>
+        <mrow><mtext>Area</mtext></mrow>
+        <mrow><msup><mtext>radius</mtext><mn>2</mn></msup></mrow>
+      </mfrac>
+	<mo>=</mo>
+      <mn>3.2</mn>
+		<mspace width="1em"/>
+		<mo>(</mo>
+      <mo>&#x2248;</mo>
+      <mn>3.14</mn>
+      <mo>&#x2248;</mo>
+      <mtext>pi</mtext>
+		<mo>)</mo>
+    </mrow>
+  </math>
+</div>
 <br><br>
 <figure class="imgbox" itemprop="image" itemscope itemtype="https://schema.org/ImageObject">
 						<img class="center-fit" src="coinMeasurement.jpg" alt="The circumference of a 1979 Dutch 2 1/2 G coin with a diameter of 29 mm measured about 93 mm on the ruler by wrapping around a thin paper strip.">
@@ -2542,86 +2572,79 @@ Since the true ratio is exactly 3.2, and that is a rational number, then we can 
 				<span itemprop="measurementTechnique">A paper strip was wrapped around a coin carefully, without stretching. One end was held firmly against the coin, while the opposite end was folded outward and adjusted until the strip covered the circumference without a visible gap or overlap. The distance from the fixed end to the fold was measured on a ruler after the strip was unwrapped.</span>
 				<br><br>
 	<div itemprop="variableMeasured" itemscope itemtype="https://schema.org/PropertyValue">
-					<span itemprop="name"><b>Diameter of the coin</b></span>:
+					<span itemprop="name"><b>Coin's diameter</b></span> =
 					<span itemprop="value">29</span>
 					<span itemprop="unitText">mm</span>
 					<meta itemprop="unitCode" content="MMT">
 						<br><br>
-					<span itemprop="description"><em>The diameter of the coin measured with a ruler matches the specification of the issuer.</em></span>
-				</div>
+		<div itemprop="valueReference" itemscope itemtype="https://schema.org/PropertyValue">
+				<span itemprop="name"><em>The coin's diameter, according to the specifications published by the issuer</em></span>,
+			<span itemprop="value"><i>29</i></span>
+				<span itemprop="unitText"><i>mm</i></span>,
+				<span itemprop="description"><em>matches the results of the measurements with a ruler.</em></span>
+				<meta itemprop="unitCode" content="MMT">
+			</div>
+			</div>
 		<br><br>
 				<div itemprop="variableMeasured" itemscope itemtype="https://schema.org/PropertyValue">
-					<span itemprop="name"><b>Thickness of the paper strip</b></span>:
-					<span itemprop="minValue">0.08333</span> —
-					<span itemprop="maxValue">0.1</span>
-					<span itemprop="unitText">mm</span>
+					<span itemprop="name"><b>Paper strip's thickness</b></span> ≈
+					<span itemprop="value">0.09</span>
+					<span itemprop="unitText">mm</span> ± ~
 					<meta itemprop="unitCode" content="MMT">
-					<br><br>
+					<div itemprop="valueReference" itemscope itemtype="https://schema.org/PropertyValue">
+				<span itemprop="value"><i>0.01</i></span>
+				<span itemprop="unitText"><i>mm</i></span>
+				<meta itemprop="unitCode" content="MMT">
+				<span itemprop="name"><i>estimated measurement uncertainty</i></span>
+					</div>
+					<br>
 					<span itemprop="description"><i>Measured with a ruler by stacking 10 and 12 layers of the paper.</i></span>
+					<span itemprop="minValue">0.08333</span> mm —
+					<span itemprop="maxValue">0.1</span> mm
 				</div>
 	<br><br>
 				<div itemprop="variableMeasured" itemscope itemtype="https://schema.org/PropertyValue">
-					<span itemprop="name"><b>Length of the paper strip</b></span>:
+					<span itemprop="name"><b>Paper strip's length</b></span> ≈
 					<span itemprop="value">93.1</span>
-					<span itemprop="unitText">mm</span>
+					<span itemprop="unitText">mm</span> ± ~
+					<meta itemprop="unitCode" content="MMT">
+			<div itemprop="valueReference" itemscope itemtype="https://schema.org/PropertyValue">
+				<span itemprop="value"><i>0.15</i></span>
+				<span itemprop="unitText"><i>mm</i></span>
+				<meta itemprop="unitCode" content="MMT">
+				<span itemprop="name"><i>estimated measurement uncertainty</i></span>
+			<br><br>
+				<span itemprop="description"><i>The ruler was graduated in millimeters. After adjusting the outward fold to eliminate visible gaps and overlaps, the paper-strip length appeared slightly greater than 93 mm but less than 93.25 mm. The best visual estimate was 93.1 mm. This estimate reflects interpolation between millimeter graduations rather than a measurement with 0.1 mm instrument resolution.</i></span>
+			</div>
 					<meta itemprop="minValue" content="93">
 					<meta itemprop="maxValue" content="93.25">
-					<meta itemprop="unitCode" content="MMT">
-	<br><br>
-					<span itemprop="description"><i>The ruler was graduated in millimeters. After adjusting the outward fold to eliminate visible gaps and overlaps, the paper-strip length appeared slightly greater than 93 mm but less than 93.25 mm. The best visual estimate was 93.1 mm. This estimate reflects interpolation between millimeter graduations rather than a measurement with 0.1 mm instrument resolution.</i></span>
-				</div>
+	</div>
 		<br><br>
 				<div itemprop="variableMeasured" itemscope itemtype="https://schema.org/PropertyValue">
-					<span itemprop="name"><b>Thickness-corrected estimate of coin circumference</b></span>:
-					<span itemprop="value">92.807</span>
-					<span itemprop="unitText">mm</span>
-						<br><br>
+					<span itemprop="name"><b>Coin's circumference</b></span> ≈
+					<span itemprop="value">92.8</span>
+					<span itemprop="unitText">mm</span> ± ~
 					<meta itemprop="unitCode" content="MMT">
-					<span itemprop="description"><i>The value is calculated by dividing the measured length of the paper strip by the quarter of the sum of its minimum and maximum thickness added to the radius of the coin, and multiplying the result by the radius of the coin:
+					<div itemprop="valueReference" itemscope itemtype="https://schema.org/PropertyValue">
+				<span itemprop="value"><i>0.5</i></span>
+				<span itemprop="unitText"><i>mm</i></span>
+				<meta itemprop="unitCode" content="MMT">
+				<span itemprop="name"><i>estimated measurement uncertainty</i></span>
+					</div>
+					<meta itemprop="description" content="Paper strip's length / (Coin's diameter + Paper strip's thickness) × Coin's diameter">
 						<br>
-						(93.1 mm / (14.5 mm + ((1/12 mm + 1/10 mm) / 4))) × 14.5 mm</i></span>
-		<br><br>
-						<span itemprop="description"><i>The minimum value is calculated by dividing the minimum measured length of the paper strip by its maximum thickness added to the radius of the coin, and multiplying the result by the radius of the coin:
-						<br>
-						(93 mm / (14.5 mm + 0.1 mm)) × 14.5 mm ≈</i></span>
-						<span itemprop="minValue"><i>92.363</i></span>
-						<span itemprop="unitText"><i>mm</i></span> 
-						<br><br>
-						<span itemprop="description"><i>The maximum value is determined by the maximum measured length of the paper strip:</i></span>
-						<span itemprop="maxValue"><i>93.25</i></span>
-					<span itemprop="unitText"><i>mm</i></span>
-				</div>
-			</div>
-	<br><br>
-<div id="correction">
-<meta itemprop="description" content="pi≠Circumference/diameter=Area/radius^2=3.2≈3.14≈pi">
-<math xmlns="http://www.w3.org/1998/Math/MathML">
+					<math xmlns="http://www.w3.org/1998/Math/MathML">
     <mrow>
-      <mtext>pi</mtext>
-	<mo>≠</mo>
 		<mfrac>
-        <mrow><mtext>Circumference</mtext></mrow>
-        <mrow><mtext>diameter</mtext></mrow>
+        <mrow><mtext>Paper strip's length</mtext></mrow>
+        <mrow><mtext>Coin's diameter</mtext><mo>+</mo><mtext>Paper strip's thickness</mtext></mrow>
 		</mfrac>
-		<mo>=</mo>
-      <mfrac>
-        <mrow><mtext>Area</mtext></mrow>
-        <mrow><msup><mtext>radius</mtext><mn>2</mn></msup></mrow>
-      </mfrac>
-	<mo>=</mo>
-      <mn>3.2</mn>      
-     <mspace width="1em"/>
-		<mo>(</mo>
-      <mo>&#x2248;</mo>
-      <mn>3.14</mn>
-      <mo>&#x2248;</mo>
-      <mtext>pi</mtext>
-		<mo>)</mo>
-    </mrow>
-  </math>
-</div>
-<br><br>
-<p itemprop="articleBody"><strong>That makes the arc value of 360° = 6.4radian, and trigonometric functions that rely on arc value have to be aligned to 3.2 respectively.</strong></p>
+		<mo>×</mo>
+<mtext>Coin's diameter</mtext>
+	</mrow>
+		</math>
+		</div>
+	</div>
 </section>
 </section>
 <br><br><br><br>
@@ -2896,7 +2919,7 @@ Also, the cylinder acts as an intermediate reference between the sphere and the 
 						<meta itemprop="thumbnailUrl" content="https://img.youtube.com/vi/rXcJhFLLP0Y/mqdefault.jpg">
 						<meta itemprop="uploadDate" content="2026-03-12T20:28:17+01:00">
 						<iframe title="The sphere experiment 2" width="420" height="315" src="https://youtube.com/embed/rXcJhFLLP0Y"></iframe>
-								<span itemprop="description"><em>The volume of a standard golf ball measured about 55.5 mL</em></span>
+								<span itemprop="description"><em>The volume of a standard golf ball is about 55.5 mL</em></span>
 				<br><br>
 						<div style="margin:12px" itemprop="about" itemscope itemtype="https://schema.org/Dataset">
 							<h5 itemprop="name">Empirical Volumetric Displacement Data</h5>
@@ -2920,29 +2943,35 @@ Also, the cylinder acts as an intermediate reference between the sphere and the 
 							<span itemprop="measurementTechnique">Liquid displacement using a golf ball and a syringe.</span>
 							<br><br>
 							<div itemprop="variableMeasured" itemscope itemtype="https://schema.org/PropertyValue">
-								<span itemprop="name"><b>Ball diameter</b></span>: 
+								<span itemprop="name"><b>Ball diameter</b></span> =
 								<span itemprop="value">42.7</span>
 								<span itemprop="unitText">mm</span>
 								<meta itemprop="unitCode" content="MMT">
 							</div>
 							<br><br>
 							<div itemprop="variableMeasured" itemscope itemtype="https://schema.org/PropertyValue">
-								<span itemprop="name"><b>Syringe capacity</b></span>: 
+								<span itemprop="name"><b>Syringe capacity</b></span> ≈
 								<span itemprop="value">5.5</span>
 								<span itemprop="unitText">mL</span>
 								<meta itemprop="unitCode" content="MLT">
 								<br><br>
-								<span itemprop="description"><em>The nominal capacity of the syringe is 5 mL, but the measurements of its length and diameter indicate 5.5 mL true capacity.</em></span>
+									<div itemprop="valueReference" itemscope itemtype="https://schema.org/PropertyValue">
+										<span itemprop="name"><i>The nominal capacity of the syringe is</i></span> 
+										<span itemprop="value"><i>5</i></span>
+										<span itemprop="unitText"><i>mL</i></span>
+										<meta itemprop="unitCode" content="MLT">
+										<span itemprop="disambiguatingDescription"><em>but the measurements of its length and diameter indicate 5.5 mL true capacity.</em></span>
+									</div>
 							</div>
 							<br><br>
 							<div itemprop="variableMeasured" itemscope itemtype="https://schema.org/PropertyValue">
-								<span itemprop="name"><b>Displacement volume of the ball</b></span>: 
+								<span itemprop="name"><b>Displacement volume of the ball</b></span> ≈
 								<span itemprop="value">55.5</span>
 								<span itemprop="unitText">mL</span>
 								<meta itemprop="unitCode" content="MLT">
 							</div>
 						</div>
-					</div>
+</div>
 </section>
 <br><br><br><br>
 <aside itemprop="offers" itemscope itemtype="https://schema.org/Offer" style="border: 2px solid red; padding: 10px" id="sphere-surface">

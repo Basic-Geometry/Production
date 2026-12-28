@@ -351,8 +351,8 @@
 		"Technically, the circumference is a perimeter. So the perimeter‑to‑diameter ratio — P / d — became pi over delta in Greek. With the diameter chosen as the reference — d = 1 —, this simplifies to pi / 1 = pi.",
 		"But this is not necessarily the ratio itself — it is the notation of that ratio. That distinction matters.",
 		"The circumference‑to‑diameter ratio is a universal geometric proportion. The numeric value commonly associated with it — 3.14…— is the result of Archimedes’ polygon‑based approximation method.",
-		"Since the true ratio is exactly 3.2, and that is a rational number, then we can — and should — write it as it is. Let the pi remain in the history books.",
-		"That makes the arc value of 360° = 6.4radian, and trigonometric functions that rely on arc value have to be aligned to 3.2 respectively."
+		"Since the true area to squared radius and circumference to diameter ratio is exactly 3.2, and that is a rational number, then we can — and shall — write it as it is. Let the pi remain in the history books. Geometry deserves better.",
+		"Radians, and trigonometric functions that rely on arc value shall be aligned to 3.2 respectively."
 	],
 	"output_schema": {
 		"type": "string",
@@ -987,5 +987,5 @@
     "background_color": "#000000",
     "display": "standalone",
     "version": "3.2",
-    "manifest_version": "2.9.1"
+    "manifest_version": "2.9.2"
 }

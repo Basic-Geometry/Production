@@ -117,7 +117,7 @@
 </div>
 <main itemscope itemtype="https://schema.org/LearningResource https://schema.org/MathSolver" id="cgs">
 <meta itemprop="name" content="Core Geometric System ™">
-<meta itemprop="dateModified" content="2026-12-28T19:45:29Z">
+<meta itemprop="dateModified" content="2026-12-30T20:39:29Z">
 <meta itemprop="accessMode" content="mathOnVisual">
 <meta itemprop="accessMode" content="textual">
 <meta itemprop="accessMode" content="visual">
@@ -2038,43 +2038,8 @@ Angles like 15°, 7.5°, and 3.75° can be derived from these using the classica
 	</mrow>
 	</math>
 </div>
-<br><br><br>
-<p itemprop="articleBody"><strong>But whether a polygon can be circumscribed about a circle depends on whether its perimeter is sufficiently greater than the circumference.
-<br>
-When the perimeter of a regular polygon equals — or is close enough to — the circumference, the sides are too short to remain tangent to the circle; they cut through the arc.</strong>
-<br>
-This behavior is easy to see in polygons with a low side count.</p>
-<br>
-<figure itemprop="image" class="imgbox" itemscope itemtype="https://schema.org/ImageObject">
-    <img class="center-fit" src="isoperimetry.png" alt="The sides of a hexagon cross the arc of an isoperimetric circle">
-<div itemprop="creator" itemscope itemtype="https://schema.org/Person">
-<meta itemprop="familyName" content="Gaál">
-<meta itemprop="givenName" content="Sándor">
-</div>
-<div itemprop="copyrightHolder" itemscope itemtype="https://schema.org/Person">
-<meta itemprop="familyName" content="Gaál">
-<meta itemprop="givenName" content="Sándor">
-</div>
-<meta itemprop="copyrightNotice" content="® All rights reserved">
-<meta itemprop="copyrightYear" content="2026">
-<meta itemprop="creditText" content="Made with the help of Vectorink.io">
-<link itemprop="license" href="https://basic-geometry.pages.dev">
-<meta itemprop="acquireLicensePage" content="https://basic-geometry.pages.dev/privacy-policy">
-<meta itemprop="contentUrl" content="https://basic-geometry.pages.dev/isoperimetry.png">
-<link itemprop="url" href="https://basic-geometry.pages.dev">
-</figure>
-<br>
-<p itemprop="articleBody"><strong>The bisection procedure guarantees that each new perimeter created by repeatedly bisecting a circumscribed hexagon is smaller than the previous one. 
-<br>
-To know if the polygons are still circumscribed at every finite step, you must already know if the perimeter is large enough that no crossing occurs.
-<br>
-Yet finding the circumference is the very purpose of the method. 
-<br>
-Archimedes discarded that, relying entirely on the traditional concept of "circumscribed", claiming that every polygon side lies on a line tangent to the circle — where a tangent is defined as touching at exactly one single point. 
-<br>
-But that is just an abstract concept; not an accurate observation, nor a true axiom.
-<br>
-It is never demonstrated; it is simply taken for granted.</strong></p>
+<br><br>
+<p itemprop="articleBody">A circumscribed polygon can be constructed by connecting the origin with two points on a tangent line at equal distances from the tangent point. Repeating this construction around the circle creates a convex polygon containing the entire circular disk if adjacent tangent segments meet at shared vertices.</p>
 <br>
 <figure itemprop="image" class="imgbox" itemscope itemtype="https://schema.org/ImageObject">
     <img class="center-fit" src="polygonApproximation.png" alt="When attempting to draw a circumscribed 24-gon via exact angle bisection (central angle 15°), the tangent lines merge, overlap, or cross the arc. The individual sides become indistinguishable or intersect the circle before reaching distinct tangent points.">
@@ -2095,118 +2060,22 @@ It is never demonstrated; it is simply taken for granted.</strong></p>
 <link itemprop="url" href="https://basic-geometry.pages.dev">
 </figure>
 <br>
-<div itemprop="about" itemscope itemtype="https://schema.org/PropertyValue">
-<span itemprop="description">A circumscribed regular polygon can be divided into as many isosceles triangles, as many sides it has. The base of each one is a side of the polygon. Each triangle has an area </span>:
+<p itemprop="articleBody">The premise of each side touching at only one tangent point was meant to guarantee that the triangle formed by the center and two points equally spaced along a tangent line contains the corresponding circular sector.
 <br><br>
-<span itemprop="name">A </span>=
-<meta itemprop="value" content="tan(180°/side count) × r^2"> 
-<math xmlns="http://www.w3.org/1998/Math/MathML">
-<mrow>
-<mo>tan</mo>
-<mo>&#x2061;</mo>
-<mrow>
-<mo>(</mo>
-<mfrac>
-<mrow>
-<mn>180</mn>
-<mo>&#xB0;</mo>
-</mrow>
-<mi>n</mi>
-</mfrac>
-<mo>)</mo>
-</mrow>
-<mo>&#x2062;</mo> <!-- Invisible times -->
-<msup>
-<mi>r</mi>
-<mn>2</mn>
-</msup>
-</mrow>
-</math>
-</div>
-<br><br>
-<div itemprop="about" itemscope itemtype="https://schema.org/PropertyValue">
-<span itemprop="description">A corresponding circular sector has an area </span>:
-<br><br>
-<span itemprop="name">A </span>=
-<meta itemprop="value" content="circle area / side count"> 
-<math xmlns="http://www.w3.org/1998/Math/MathML">
-<mrow>
-<mfrac>
-<mi>circle area</mi>
-<mi>n</mi>
-</mfrac>
-</mrow>
-</math>
-</div>
-<br><br>
-<div itemprop="about" itemscope itemtype="https://schema.org/PropertyValue">
-<span itemprop="description">The circumference expressed in terms of circle area</span>:
-<br><br>
-<span itemprop="name">C </span>=
-<meta itemprop="value" content="2 × circle area / radius"> 
-<math xmlns="http://www.w3.org/1998/Math/MathML">
-<mrow>
-<mfrac>
-<mrow>
-<mn>2</mn>
-<mo>&#x2062;</mo> <!-- Invisible times -->
-<mi>circle area</mi>
-</mrow>
-<mi>r</mi>
-</mfrac>
-</mrow>
-</math>
-</div>
-<br><br>
-<div itemprop="articleBody">
-<p><strong>The premise of each side touching at only one point was meant to guarantee that the triangle formed by two vertices and the origin should structurally contain the entire circle slice, forcing the straight side to be strictly longer than the arc, ensuring that every polygon obtained by repeatedly bisecting a circumscribed hexagon remains circumscribed in the finite side count interval, and it collapses into the circle at infinity:</strong></p>
-<br>
-<math xmlns="http://www.w3.org/1998/Math/MathML">
-<mrow>
-<mi>"</mi> 
-<mfrac>
-<mi>circle area</mi>
-<mrow>
-<mi>r</mi>
-<mo>&#x00D7;</mo>
-<mi>n</mi>
-</mrow>
-</mfrac>
-<mo>&lt;</mo>
-<mo>tan</mo>
-<mo>&#x2061;</mo>
-<mrow>
-<mo>(</mo>
-<mfrac>
-<mrow>
-<mn>180</mn>
-<mo>&#xB0;</mo>
-</mrow>
-<mi>n</mi>
-</mfrac>
-<mo>)</mo>
-</mrow>
-<mo>&#x2062;</mo> <!-- Invisible times -->
-<mi>r</mi>
-<mi>"</mi> 
-</mrow>
-</math>
-</div>
-<br><br>
-<p itemprop="articleBody">According to traditional geometry,</p>
+According to traditional geometry,</p>
 <ul style="margin:6px" itemprop="articleBody">
     <li>"a point is dimensionless, meaning it has no width, nor height — or width = 0, height = 0",</li>
 	<li>"a line is a set of points, therefore, it has no thickness".</li>
 </ul>
 <br>
-<p itemprop="articleBody"><strong>Note that under these premises, even if an abstract point is assigned a dimension of zero, any realized or constructed line must possess an operational width of at least one constituent spatial unit.</strong>
+<p itemprop="articleBody"><strong>But those are just abstract concepts; not accurate observations. They were never demonstrated; they are simply stated. 
 <br><br>
-The tangent point T and its two adjacent points T₋₁ and T₊₁ form a 3‑point long section on the tangent line.
-<br>
-Classical geometry insists that these adjacent points must not coincide with the arc, which implicitly requires a non-zero separation between the tangent line and the points adjacent to the tangent point on the circular arc (A₋₁ and A₊₁).
+Moreover, under these premises, even if an abstract point is assigned a dimension of zero, any realized or constructed line must possess an operational width of at least one constituent spatial unit.</strong>
+<br><br>
+The tangent point T and its two adjacent points T₋₁ and T₊₁ form a 3‑point long section on the tangent line. Classical geometry insists that these adjacent points must not coincide with the arc, which implicitly requires a non-zero separation between the tangent line and the points adjacent to the tangent point on the circular arc (A₋₁ and A₊₁).
 <br>
 This separation is never quantified, because classical geometry assumes infinite resolution. The classical framework relies on an idealized continuum where space is arbitrarily divisible.
-<br><br>
+<br>
 But the geometry is forced to confront physical spatial reality once we assign even the smallest operational width to a point to ensure separation.</p>
 <br>
 <figure itemprop="image" class="imgbox" itemscope itemtype="https://schema.org/ImageObject">
@@ -2228,11 +2097,7 @@ But the geometry is forced to confront physical spatial reality once we assign e
 <link itemprop="url" href="https://basic-geometry.pages.dev">
 </figure>
 <br>
-<p itemprop="articleBody">The height of a circular arc over a chord is the sagitta.
-<br><br>
-<strong>To maintain a full point of separation over a 3‑point long segment, the sagitta‑to‑chord ratio would need to exceed 3 : 4. That is an unrealistically steep curve.</strong>
-<br>
-This is where the traditional concept of tangency becomes visibly distorted.</p>
+<p itemprop="articleBody">Maintaining a full point-sized separation between the tangent line and the adjacent arc points requires a minimum curvature that becomes incompatible with increasingly shallow arcs.</p>
 <br>
 <figure itemprop="image" class="imgbox" itemscope itemtype="https://schema.org/ImageObject">
     <img class="center-fit" src="arcAndOverlappingLine.png" alt="The arc and the line segment become indistinguishable across a finite interval — they physically and logically coincide.">
@@ -2255,7 +2120,7 @@ This is where the traditional concept of tangency becomes visibly distorted.</p>
 <br>
 <p itemprop="articleBody">In reality, as the side count increases in a regular polygon, the central angle subtended by a single side drops significantly — it approaches 0°. 
 <br>
-<strong>For any macro-scale circle, the central angle subtended by three contiguous spatial units is an infinitesimal fraction of a degree. At these microscopic angles, the sagitta collapses quadratically toward zero — falling orders of magnitude below the single-unit threshold required to maintain physical separation between the arc and the tangent line.</strong></p> 
+For any macro-scale circle, the central angle subtended by three contiguous spatial units is an infinitesimal fraction of a degree. At these microscopic angles, the sagitta collapses quadratically toward zero — falling orders of magnitude below the single-unit threshold required to maintain physical separation between the arc and the tangent line.</p> 
 <br>
 <figure itemprop="image" class="imgbox" itemscope itemtype="https://schema.org/ImageObject">
     <img class="center-fit" src="arcAndLine.png" alt="The points representing the arc and the points representing the line occupy the same spatial locations, meaning single‑point tangency dissolves into a shared, multi‑point tangent section.">
@@ -2276,19 +2141,40 @@ This is where the traditional concept of tangency becomes visibly distorted.</p>
 <link itemprop="url" href="https://basic-geometry.pages.dev">
 </figure>
 <br>
-<p itemprop="articleBody"><strong>If the separation distance between the arc and the line drops below the dimension of a single constituent point, the gap between the polygon's side and the circular arc ceases to exist. The points representing the arc and the points representing the line occupy the same spatial locations, meaning single‑point tangency dissolves into a shared, multi‑point tangent section. The arc and the line segment become indistinguishable across a finite interval — they physically and logically coincide. The supposed tangent lines merge, overlap, or cross the arc. The required vertex clearance approaches spatial insignificance. 
-<br><br>
-Classical limits assume infinite resolution to avoid this collapse. Classical geometry insists on maintaining a physical gap by declaring the tiny separation distance to be the "new minimum unit," but that comes with an inevitable consequence: the original tangent point itself morphs into a segment composed of several of these new minimum units. 
+<p itemprop="articleBody">If the separation distance between the arc and the line drops below the dimension of a single constituent point, the gap between the polygon's side and the circular arc ceases to exist. The points representing the arc and the points representing the line occupy the same spatial locations, meaning single‑point tangency dissolves into a shared, multi‑point tangent section. The arc and the line segment become indistinguishable across a finite interval — they physically and logically coincide. The supposed tangent lines merge, overlap, or cross the arc. The required vertex clearance approaches spatial insignificance. 
 <br>
-Either path leads to the same inescapable conclusion: Classical tangency is not physically or logically realizable under its own axioms. It is just a mathematical abstraction. In reality, as the angle shrinks, the curve flattens relative to the line, creating a multi-point span of coincidence / overlap. The boundary is not touching at an isolated 0‑dimensional point; the polygon's side and the arc are forced into a multi‑point coincidence. 
-<br><br>
-Why that is pivotal: 
-<br><br>
-Archimedean pi bounds rely on taking the side count to infinity — which explicitly forces the central angle of each section approaching 0°. 
+Classical geometry uses infinite resolution to avoid this collapse, and to maintain a physical gap by declaring the tiny separation distance to be the "new minimum unit," but that comes with an inevitable consequence: the original tangent point itself morphs into a segment composed of several of these new minimum units. 
 <br>
-As the side count approaches infinity and the central angles approach 0°, the lack of the idealized single‑point tangency invalidates the comparison that classical pi derivations rely upon. 
+Either path leads to the same inescapable conclusion: The traditional concept of single-point tangency is not physically or logically realizable under its own axioms. It is just a mathematical abstraction. In reality, as the angle shrinks, the curve flattens relative to the line, creating a multi-point span of coincidence / overlap. The boundary is not touching only at an isolated 0‑dimensional point; the polygon's side and the arc are forced into a multi‑point coincidence. 
+<br>
+Theoretically, any point on the tangent line, other than the tangent point should lie strictly outside of the circle, but the vertex clearance approaches spatial insignificance. Containment becomes less obvious. 
 <br><br>
-The classical argument that the polygons remain tangent indefinitely fails. 
+Also, geometric enclosure and perimeter inequality are distinct properties. The fact that a polygon encloses a circle does not, by itself, establish that its perimeter must exceed the circumference. 
+<br>
+Because the tangent segment and circular arc span the same central angle, their points can be paired through radial projection. The tangent is perpendicular at the point of tangency and meets successive radial rays obliquely, so projecting along those rays increases distances outward, and should leave the arc shorter. 
+<br>
+But the tangent segment's greater distance from the center does not independently establish its greater length. Without accounting for the curvature of the enclosed arc, we cannot conclude merely from its position that the tangent segment is longer. 
+<br><br>
+Imagine two vertical poles (d1 and d2) standing on the Earth, about 50 yards apart. Each pole is vertical at its own location, so each one aligns with its own local radius of the Earth. Because the Earth is curved, the poles are not exactly parallel, but the angle between them is extremely small.
+<br><br>
+Place a straight rod (s) across the tops of the two poles. The rod is just long enough to rest on the edges of the poles without falling between them.
+<br><br>
+If we install a third pole (r) exactly halfway between the two, that middle pole must be cut slightly shorter, because the straight rod does not follow the curvature of the Earth.
+<br><br>
+In this setup, r represents the radius of a circle, d1 and d2 represent the diagonals of a circumscribed polygon with a high side count, and s represents one of its sides. 
+<br><br>
+Replace the straight rod with another rod of the same total length (s), but bent so that it follows the curvature of the Earth. The rod’s total length does not change. But when it bends, the effective horizontal distance between its endpoints shrinks, so its ends necessarily slip downward between the poles. The bent rod becomes an arc segment.</p>
+<br>
+<ul style="margin:6px" itemprop="articleBody">
+    <li>The straight rod and the bent rod have the same total length, yet, the straight rod sits above the curved surface only because it is straight. The bent rod dips down because its endpoints move closer together.</li>
+	<li>Over such a short span, many points of the straight rod and the bent rod coincide. The fact that the straight rod lies outside the curved surface does not imply it is longer than the arc.</li>
+</ul>
+<br>
+<p itemprop="articleBody">This directly corresponds to the side of a circumscribed polygon and the arc beneath it. The side being outside the circle does not guarantee it is longer. In fact, it lies outside only partially, because they largely coincide. The bent rod would slip down even if it was slightly longer. The difference between the straight and curved shapes is so small that they share almost the same points.
+<br><br>
+This shows the critical flaw in the Archimedean method. 
+<br>
+The bisection procedure progressively reduces the calculated perimeter of each circumscribed polygon. If these perimeters fall below the circle's actual circumference, they can no longer serve as upper bounds, even though the polygons remain structurally circumscribed. 
 <br>
 It cannot be used to refute the circumference = 3.2diameter. 
 <br><br>
@@ -2330,39 +2216,10 @@ If we treat the filled space as a perfect hexagon and the hole as a perfect insc
 <ul style="margin:6px" itemprop="articleBody">
     <li>Bees can make a hexagon around a circle.</li>
 	<li>Bees could make an octagon around a circle.</li>
-	<li>But at some point — around 12 sides — the walls would collapse inward because the straight edges cannot maintain tangency.</li>
+	<li>But at some point — around 12 sides — the walls would collapse.</li>
 </ul>
 <br><br>
-<p itemprop="articleBody">Another analog example from a different perspective: 
-<br><br>
-Imagine two vertical poles (d1 and d2) standing on the Earth, about 50 yards apart. Each pole is vertical at its own location, so each one aligns with its own local radius of the Earth. Because the Earth is curved, the poles are not exactly parallel, but the angle between them is extremely small.
-<br><br>
-Place a straight rod (s) across the tops of the two poles. The rod is just long enough to rest on the edges of the poles without falling between them.
-<br><br>
-If we install a third pole (r) exactly halfway between the two, that middle pole must be cut slightly shorter, because the straight rod does not follow the curvature of the Earth.
-<br><br>
-In this setup, r represents the radius of a circle, d1 and d2 represent the diagonals of a circumscribed polygon with a high side count, and s represents one of its sides. 
-<br><br>
-Now replace the straight rod with another rod of the same total length (s), but bent so that it follows the curvature of the Earth. The rod’s total length does not change. But when it bends, the effective horizontal distance between its endpoints shrinks, so its ends necessarily slip downward between the poles. The bent rod becomes an arc segment.</p>
-<br>
-<p>Here are the key insights:</p>
-<br>
-<ul style="margin:6px" itemprop="articleBody">
-    <li>The straight rod and the bent rod have the same total length, yet, the straight rod sits above the curved surface only because it is straight. The bent rod dips down because its endpoints move closer together.</li>
-	<li>Over such a short span, many points of the straight rod and the bent rod coincide. The fact that the straight rod lies outside the curved surface does not imply it is longer than the arc.</li>
-</ul>
-<br>
-<p itemprop="articleBody">This directly corresponds to the side of a circumscribed polygon and the arc beneath it. The side being outside the circle does not guarantee it is longer. In fact, it lies outside only partially, because they largely coincide. The bent rod would slip down even if it was slightly longer. The difference between the straight and curved shapes is so small that they share almost the same points.
-<br><br>
-This shows the critical flaw in the Archimedean method. The classical approach of single‑point tangency — and all assumptions based on it — fail here. The circumscribed‑polygon upper limit is not structurally guaranteed.
-<br><br>
-<strong>The assumption “we can always bisect again and obtain another circumscribed polygon” fails constructively at a surprisingly small, finite side count, not only in some unreachable infinite limit.
-<br>
-Once the perimeter of the constructed polygon falls below the true circumference, the tangent‑doubling formulas no longer describe a real circumscribed polygon. They describe a figure that has already slipped inside the circle. 
-<br><br>
-So the theoretical “infinite‑sided circumscribed polygon” does not collapse into the circle from above.  
-<br>
-It is simply a polygon whose sides have become so short that they no longer maintain tangency. It behaves more like a polygon pushed inward by isoperimetry than like a circle approached by limits.
+<p itemprop="articleBody"><strong>The assumption “we can always bisect again and obtain another upper limit” fails at a surprisingly small, finite side count.
 <br><br>
 The floor of Archimedes’ “upper limit” approaches the ceiling of the lower limit by passing through the true circumference unknowingly.
 <br><br>
@@ -2427,7 +2284,7 @@ Despite their variety, all such approximation methods share two essential featur
   </mrow>
 </math>
 <br><br>
-<p itemprop="articleBody"><strong>But calculus is not a source of truth.
+<p itemprop="articleBody"><strong>But integral calculus is not a source of truth.
 <br><br>
 There are many different calculus methods, but ultimately all of them are compact notations of a set of basic operations — addition, subtraction, multiplication, division — and inherit whatever assumptions those operations rest on.
 <br><br>
@@ -2529,6 +2386,9 @@ Radians, and trigonometric functions that rely on arc value shall be aligned to 
   </math>
 </div>
 <br><br>
+<div style="margin:12px" itemprop="subjectOf" itemscope itemtype="https://schema.org/Dataset" id="coin-data">
+				<h5 itemprop="name">Empirical Circumference Measurement Data</h5>
+				<br>
 <figure class="imgbox" itemprop="image" itemscope itemtype="https://schema.org/ImageObject" id="coin-measurement">
 						<img class="center-fit" src="coinMeasurement.jpg" alt="The circumference of a 1979 Dutch 2 1/2 G coin with a diameter of 29 mm measured about 93 mm on the ruler by wrapping around a thin paper strip.">
 						<div itemprop="creator" itemscope itemtype="https://schema.org/Person">
@@ -2551,9 +2411,6 @@ Radians, and trigonometric functions that rely on arc value shall be aligned to 
 							<figcaption><em>The circumference of a coin with a diameter of 29 mm measured about 93 mm on a ruler with a thin paper strip.</em></figcaption>
 </figure>
 <br><br>
-<div style="margin:12px" itemprop="subjectOf" itemscope itemtype="https://schema.org/Dataset" id="coin-data">
-				<h5 itemprop="name">Empirical Circumference Measurement Data</h5>
-				<br>
 	<span itemprop="description">Physical measurements aiming to determine the true circumference of a coin.</span>
 							<br><br>
 				<div itemprop="creator" itemscope itemtype="https://schema.org/Person">
@@ -2913,6 +2770,9 @@ Under non-zero thickness conditions, band overhangs, and tiny offsets or alignme
 <br>
 Also, the cylinder acts as an intermediate reference between the sphere and the cube baseline. <strong>An exhaustion overestimate built from disks necessarily results in a relative underestimate of the cylinder. That can flip a nominal sphere overestimate into an underestimate against the cube baseline.</strong></p>
 <br>
+<div style="margin:12px" itemprop="subjectOf" itemscope itemtype="https://schema.org/Dataset" id="ball-data">
+							<h5 itemprop="name">Empirical Volumetric Displacement Data</h5>
+							<br>
 <div itemprop="subjectOf" itemscope itemtype="http://schema.org/VideoObject" id="ball-measurement">
 	<meta itemprop="embedUrl" content="https://youtube.com/embed/rXcJhFLLP0Y">
 						<meta itemprop="name" content="The sphere experiment 2">
@@ -2920,10 +2780,8 @@ Also, the cylinder acts as an intermediate reference between the sphere and the 
 						<meta itemprop="uploadDate" content="2026-03-12T20:28:17+01:00">
 						<iframe title="The sphere experiment 2" width="420" height="315" src="https://youtube.com/embed/rXcJhFLLP0Y"></iframe>
 								<span itemprop="description"><em>The volume of a standard golf ball is about 55.5 mL</em></span>
-				<br><br>
-						<div style="margin:12px" itemprop="about" itemscope itemtype="https://schema.org/Dataset" id="ball-data">
-							<h5 itemprop="name">Empirical Volumetric Displacement Data</h5>
-							<br>
+</div>
+	<br>
 							<span itemprop="description">Physical measurements aiming to determine the true volume of a ball.</span>
 							<br><br>
 							<div itemprop="creator" itemscope itemtype="https://schema.org/Person">
@@ -2991,7 +2849,6 @@ Also, the cylinder acts as an intermediate reference between the sphere and the 
 				<meta itemprop="unitCode" content="MLT">
 				<span itemprop="name"><i>estimated measurement uncertainty</i></span>
 					</div>
-						</div>
 						</div>
 </div>
 </section>
@@ -7769,27 +7626,35 @@ document.getElementById('frustum-cone-height').addEventListener('input', updateF
     <br>
 	  <span itemprop="description"><strong>The mathematical constant pi≈3.14... was approximated by assuming that the circumference rests in between the theoretical maximum perimeter of the inscribed polygon and the minimum of the circumscribed polygon.</strong></span>
 	<br><br>
-	  <span itemprop="disambiguatingDescription"><strong>But whether a polygon can be circumscribed about a circle depends on whether its perimeter is sufficiently greater than the circumference. 
-When the perimeter of a regular polygon equals — or is close enough to — the circumference, the sides are too short to remain tangent to the circle; they cut through the arc. 
-This behavior is easy to see in polygons with a low side count. 
-The bisection procedure guarantees that each new perimeter created by repeatedly bisecting a circumscribed hexagon is smaller than the previous one. 
-To know if the polygons are still circumscribed at every finite step, you must already know if the perimeter is large enough that no crossing occurs. 
-Yet finding the circumference is the very purpose of the method. 
-Archimedes discarded that, relying entirely on the traditional concept of "circumscribed", claiming that every polygon side lies on a line tangent to the circle — where a tangent is defined as touching at exactly one single point. 
-But that is just an abstract concept; not an accurate observation, nor a true axiom. 
-It is never demonstrated; it is simply taken for granted. 
-The premise of each side touching at only one point was meant to guarantee that the vertices lay strictly outside of the circle, hence the triangle formed by the tangent point, vertex, and midpoint should structurally contain the entire circle slice, forcing the straight side to be strictly longer than the arc, ensuring that every polygon obtained by repeatedly bisecting a circumscribed hexagon remains circumscribed in the finite side count interval, and it collapses into the circle at infinity. 
-According to traditional geometry, "a point is dimensionless, meaning it has no width, nor height — or width = 0, height = 0" and "a line is a set of points, therefore, it has no thickness". Note that under these premises, even if an abstract point is assigned a dimension of zero, any realized or constructed line must possess an operational width of at least one constituent spatial unit. 
-To maintain a full point of separation over a 3‑point long segment, the sagitta‑to‑chord ratio would need to exceed 3 : 4. That is an unrealistically steep curve. 
-This is where the traditional concept of tangency becomes visibly distorted. 
-In reality, as the side count increases in a regular polygon, the central angle subtended by a single side drops significantly — it approaches 0°. 
+	  <span itemprop="disambiguatingDescription"><strong>A circumscribed polygon can be constructed by connecting the origin with two points on a tangent line at equal distances from the tangent point. Repeating this construction around the circle creates a convex polygon containing the entire circular disk if adjacent tangent segments meet at shared vertices. 
+The premise of each side touching at only one tangent point was meant to guarantee that the triangle formed by the center and two points equally spaced along a tangent line contains the corresponding circular sector. 
+According to traditional geometry, 
+"a point is dimensionless, meaning it has no width, nor height — or width = 0, height = 0",
+"a line is a set of points, therefore, it has no thickness".
+But those are just abstract concepts; not accurate observations. They were never demonstrated; they are simply stated. 
+Moreover, under these premises, even if an abstract point is assigned a dimension of zero, any realized or constructed line must possess an operational width of at least one constituent spatial unit.
+The tangent point T and its two adjacent points T₋₁ and T₊₁ form a 3‑point long section on the tangent line. Classical geometry insists that these adjacent points must not coincide with the arc, which implicitly requires a non-zero separation between the tangent line and the points adjacent to the tangent point on the circular arc (A₋₁ and A₊₁).
+This separation is never quantified, because classical geometry assumes infinite resolution. The classical framework relies on an idealized continuum where space is arbitrarily divisible.
+But the geometry is forced to confront physical spatial reality once we assign even the smallest operational width to a point to ensure separation. 
+Maintaining a full point-sized separation between the tangent line and the adjacent arc points requires a minimum curvature that becomes incompatible with increasingly shallow arcs. 
+In reality, as the side count increases in a regular polygon, the central angle subtended by a single side drops significantly — it approaches 0°.
 For any macro-scale circle, the central angle subtended by three contiguous spatial units is an infinitesimal fraction of a degree. At these microscopic angles, the sagitta collapses quadratically toward zero — falling orders of magnitude below the single-unit threshold required to maintain physical separation between the arc and the tangent line. 
-If the separation distance between the arc and the line drops below the dimension of a single constituent point, the gap between the polygon's side and the circular arc ceases to exist. The points representing the arc and the points representing the line occupy the same spatial locations, meaning single‑point tangency dissolves into a shared, multi‑point tangent section. The arc and the line segment become indistinguishable across a finite interval — they physically and logically coincide. The supposed tangent lines merge, overlap, or cross the arc. The required vertex clearance approaches spatial insignificance.
-Classical limits assume infinite resolution to avoid this collapse. Classical geometry insists on maintaining a physical gap by declaring the tiny separation distance to be the "new minimum unit," but that comes with an inevitable consequence: the original tangent point itself morphs into a segment composed of several of these new minimum units. 
-Either path leads to the same inescapable conclusion: Classical tangency is not physically or logically realizable under its own axioms. It is just a mathematical abstraction. In reality, as the angle shrinks, the curve flattens relative to the line, creating a multi-point span of coincidence / overlap. The boundary is not touching at an isolated 0‑dimensional point; the polygon's side and the arc are forced into a multi‑point coincidence. 
-Why that is pivotal: Archimedean pi bounds rely on taking the side count to infinity — which explicitly forces the central angle of each section approaching 0°. 
-As the side count approaches infinity and the central angles approach 0°, the lack of the idealized single‑point tangency invalidates the comparison that classical pi derivations rely upon. 
-The classical argument that the polygons remain tangent indefinitely fails. 
+If the separation distance between the arc and the line drops below the dimension of a single constituent point, the gap between the polygon's side and the circular arc ceases to exist. The points representing the arc and the points representing the line occupy the same spatial locations, meaning single‑point tangency dissolves into a shared, multi‑point tangent section. The arc and the line segment become indistinguishable across a finite interval — they physically and logically coincide. The supposed tangent lines merge, overlap, or cross the arc. Classical geometry assumes infinite resolution to avoid this collapse, and to maintain a physical gap by declaring the tiny separation distance to be the "new minimum unit," but that comes with an inevitable consequence: the original tangent point itself morphs into a segment composed of several of these new minimum units. 
+Either path leads to the same inescapable conclusion: the traditional concept of single-point tangency is not physically or logically realizable under its own axioms. It is just a mathematical abstraction. 
+In reality, as the angle shrinks, the curve flattens relative to the line, creating a multi-point span of coincidence / overlap. The boundary is not touching at an isolated 0‑dimensional point; the polygon's side and the arc are forced into a multi‑point coincidence. 
+Theoretically, any point on the tangent line, other than the tangent point should lie strictly outside of the circle, but the vertex clearance approaches spatial insignificance. Containment becomes less obvious. 
+Also, geometric enclosure and perimeter inequality are distinct properties. The fact that a polygon encloses a circle does not, by itself, establish that its perimeter must exceed the circumference. 
+Because the tangent segment and circular arc span the same central angle, their points can be paired through radial projection. The tangent is perpendicular at the point of tangency and meets successive radial rays obliquely, so projecting along those rays increases distances outward, and should leave the arc shorter. 
+But the tangent segment's greater distance from the center does not independently establish its greater length. Without accounting for the curvature of the enclosed arc, we cannot conclude merely from its position that the tangent segment is longer. 
+Imagine two vertical poles (d1 and d2) standing on the Earth, about 50 yards apart. Each pole is vertical at its own location, so each one aligns with its own local radius of the Earth. Because the Earth is curved, the poles are not exactly parallel, but the angle between them is extremely small. 
+Place a straight rod (s) across the tops of the two poles. The rod is just long enough to rest on the edges of the poles without falling between them.
+If we install a third pole (r) exactly halfway between the two, that middle pole must be cut slightly shorter, because the straight rod does not follow the curvature of the Earth. 
+In this setup, r represents the radius of a circle, d1 and d2 represent the diagonals of a circumscribed polygon with a high side count, and s represents one of its sides. 
+Now replace the straight rod with another rod of the same total length (s), but bent so that it follows the curvature of the Earth. The rod’s total length does not change. But when it bends, the effective horizontal distance between its endpoints shrinks, so its ends necessarily slip downward between the poles. The straight rod and the bent rod have the same total length, yet, the straight rod sits above the curved surface only because it is straight. The bent rod dips down because its endpoints move closer together.
+Over such a short span, many points of the straight rod and the bent rod coincide. The fact that the straight rod lies outside the curved surface does not imply it is longer than the arc. 
+This directly corresponds to the side of a circumscribed polygon and the arc beneath it. The side being outside the circle does not guarantee it is longer. In fact, it lies outside only partially, because they largely coincide. The bent rod would slip down even if it was slightly longer. The difference between the straight and curved shapes is so small that they share almost the same points. 
+This shows the critical flaw in the Archimedean method.
+The bisection procedure progressively reduces the calculated perimeter of each circumscribed polygon. If these perimeters fall below the circle's actual circumference, they can no longer serve as upper bounds, even though the polygons remain structurally circumscribed. 
 It cannot be used to refute the circumference = 3.2diameter. 
 The area–square construction gives the true ratio. 
 Differentiating with respect to the radius gives a circumference exactly 3.2diameter. 
@@ -7806,23 +7671,17 @@ This finite construction avoids the infinite-regress trap entirely.</strong>
 		  <br>
 		  Comparing to the true circumference, 3.2d: A hexagon can be circumscribed about a circle. An octagon can still be circumscribed. But as the number of sides increases, each side becomes shorter and shorter, and eventually the straight sides can no longer maintain true tangency. They begin to cut through the circle instead of just touching it. The 12‑gon is a borderline case. Its perimeter is still slightly greater than 3.2d, so it may or may not maintain true tangency. But the 24‑gon — and any polygon with more sides — cannot be circumscribed at all, because a circumscribed polygon must always satisfy P(n) > C. Once P(n) drops below 3.2d, the sides become too short to touch the circle at a single point. They inevitably cut through the arc instead of remaining outside it. 
 		  <br>
-		  Think of a honeycomb cell. The bees build a perfect hexagon, fill it, and later dig a circular hole inside it. If we treat the filled space as a perfect hexagon and the hole as a perfect inscribed circle, we get a very clear picture of what “circumscribed” and “inscribed” really mean in practice. Bees can make a hexagon around a circle. Bees could make an octagon around a circle. But at some point — around 12 sides — the walls would collapse inward because the straight edges cannot maintain tangency. 
+		  Think of a honeycomb cell. The bees build a perfect hexagon, fill it, and later dig a circular hole inside it. If we treat the filled space as a perfect hexagon and the hole as a perfect inscribed circle, we get a very clear picture of what “circumscribed” and “inscribed” really mean in practice. Bees can make a hexagon around a circle. Bees could make an octagon around a circle. But at some point — around 12 sides — the walls would collapse. 
 		  <br>
-		  <strong>This shows the critical flaw in the Archimedean method. The classical approach of single‑point tangency — and all assumptions based on it — fail here. The circumscribed‑polygon upper limit is not structurally guaranteed. 
-The assumption “we can always bisect again and obtain another circumscribed polygon” fails constructively at a surprisingly small, finite side count, not only in some unreachable infinite limit. 
-Once the perimeter of the constructed polygon falls below the true circumference, the tangent‑doubling formulas no longer describe a real circumscribed polygon. They describe a figure that has already slipped inside the circle. 
-So the theoretical “infinite‑sided circumscribed polygon” does not collapse into the circle from above. 
-It is simply a polygon whose sides have become so short that they no longer maintain tangency. It behaves more like a polygon pushed inward by isoperimetry than like a circle approached by limits. 
-The floor of Archimedes’ “upper limit” approaches the ceiling of the lower limit by passing through the true circumference unknowingly. 
-Hence, the convergence toward ~3.14d is not a discovery of the pi, not even a well-defined limit, but an artifact of forcing a construction that has already become geometrically impossible.</strong></span>
-Since the true area to squared radius and circumference to diameter ratio is exactly 3.2, and that is a rational number, then we can — and shall — write it as it is. Let the pi remain in the history books. Geometry deserves better.
-Radians, and trigonometric functions that rely on arc value shall be aligned to 3.2 respectively.</strong></span>
+		  <strong>The assumption “we can always bisect again and obtain another upper limit” fails at a surprisingly small, finite side count.
+The floor of Archimedes’ “upper limit” approaches the ceiling of the lower limit by passing through the true circumference unknowingly.
+Hence, the convergence toward ~3.14d is  not a discovery of the pi, not even a well-defined limit, but an artifact of forcing a construction that has already become geometrically impossible.</strong>
 	</a>
   </div>
 <br><br><br>
 	<div itemprop="itemListElement" itemscope itemtype="https://schema.org/ListItem">
     <meta itemprop="position" content="5">
-    <a class="rounded-button" href="#coin-measurement" itemprop="item">
+    <a class="rounded-button" href="#coin-data" itemprop="item">
       <h3 itemprop="name">Empirical Circumference Measurement Data</h3>
 		<br>
 		<span itemprop="description">Physical measurements aiming to determine the true circumference of a coin.
@@ -7882,7 +7741,7 @@ More importantly, the cylinder acts as an intermediate reference between the sph
 <br><br><br>
 	<div itemprop="itemListElement" itemscope itemtype="https://schema.org/ListItem">
     <meta itemprop="position" content="7">
-    <a class="rounded-button" href="#ball-measurement" itemprop="item">
+    <a class="rounded-button" href="#ball-data" itemprop="item">
       <h3 itemprop="name">Empirical Volumetric Displacement Data</h3>
 		<br>
 		<span itemprop="description">Physical measurements aiming to determine the true volume of a ball.
